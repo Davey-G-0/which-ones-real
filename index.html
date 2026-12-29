@@ -1,108 +1,118 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <meta name="theme-color" content="#0f1220" />
-  <title>Which One's Real? — Party Game</title>
-  <meta name="description" content="A party game: spot the real story from the fakes." />
-  <!-- iOS PWA -->
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="Real or Fake" />
-  <link rel="apple-touch-icon" href="icon-180.png" />
-  <link rel="manifest" href="manifest.json" />
-  <link rel="icon" href="icon-192.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Which One's Real? — Party Game</title>
+<meta name="description" content="One of these true stories really happened. Only one. Can you spot it? A pass-and-play party game with 273+ verified stories.">
+<meta name="theme-color" content="#0d0b1a">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div id="app" class="app">
-    <!-- ============ HOME / SETUP ============ -->
-    <section id="screen-home" class="screen active">
-      <div class="logo-block">
-        <div class="logo-badge">🔎</div>
-        <h1 class="logo">Which One's <span class="accent">Real?</span></h1>
-        <p class="tagline">One real story. Three total lies. The real one always sounds fake.</p>
-      </div>
+<div class="app">
 
-      <div class="card setup-card">
-        <h2 class="card-title">Players</h2>
-        <div id="player-chips" class="player-chips"></div>
-        <div class="add-player-row">
-          <input id="player-name" type="text" class="name-input" placeholder="Player name" maxlength="16" />
-          <button id="add-player" class="btn btn-primary">+ Add</button>
+  <!-- ================= HOME ================= -->
+  <section id="screen-home" class="screen active">
+    <header class="logo-block">
+      <div class="logo-badge" aria-hidden="true">🕵️</div>
+      <h1 class="logo">Which One's <span class="accent">Real?</span></h1>
+      <p class="tagline">Three headlines. One really happened.<br>It's always the one that sounds fake.</p>
+    </header>
+
+    <div class="card">
+      <h2 class="card-title">Players</h2>
+      <div id="player-chips" class="player-chips" aria-live="polite"></div>
+      <div class="add-player-row">
+        <input id="player-name" class="name-input" type="text" maxlength="16" placeholder="Add a player…" autocomplete="off">
+        <button id="add-player-btn" class="btn btn-primary" aria-label="Add player">Add</button>
+      </div>
+      <button id="add-default-players" class="ghost-link">＋ Quick-add 4 players</button>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title">Mode</h2>
+      <div id="mode-grid" class="mode-grid" role="radiogroup" aria-label="Game mode"></div>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title">Story pool</h2>
+      <div class="filter-row">
+        <span class="filter-label">Topic</span>
+        <div id="filter-segment" class="filter-chips"></div>
+      </div>
+      <div class="filter-row">
+        <span class="filter-label">Where</span>
+        <div id="filter-region" class="filter-chips"></div>
+      </div>
+      <div class="filter-row">
+        <span class="filter-label">When</span>
+        <div id="filter-era" class="filter-chips"></div>
+      </div>
+      <p id="pool-count" class="pool-count" aria-live="polite"></p>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title">Hall of Fame</h2>
+      <div id="highscores"></div>
+    </div>
+
+    <button id="start-game" class="btn btn-primary btn-big" disabled>Start Game</button>
+  </section>
+
+  <!-- ================= GAME ================= -->
+  <section id="screen-game" class="screen">
+    <header class="game-header">
+      <button id="quit-btn" class="quit-btn" aria-label="Quit game">✕</button>
+      <div class="turn-indicator">
+        <span id="turn-avatar" class="turn-avatar" aria-hidden="true">🦊</span>
+        <div class="turn-text">
+          <span id="turn-name" class="turn-name">Player</span>
+          <span id="turn-label" class="turn-label">picks the real one</span>
         </div>
-        <button id="add-default-players" class="ghost-link">Quick add 4 players</button>
       </div>
+      <span id="round-pip" class="round-pip">1/24</span>
+    </header>
 
-      <div class="card setup-card">
-        <h2 class="card-title">Game Mode</h2>
-        <div id="mode-grid" class="mode-grid"></div>
-      </div>
+    <div id="category-banner" class="category-banner"></div>
 
-      <div class="card setup-card">
-        <h2 class="card-title">Filter the Stories</h2>
-        <div class="filter-row"><span class="filter-label">Topic</span><div id="filter-segment" class="filter-chips"></div></div>
-        <div class="filter-row"><span class="filter-label">Where</span><div id="filter-region" class="filter-chips"></div></div>
-        <div class="filter-row"><span class="filter-label">When</span><div id="filter-era" class="filter-chips"></div></div>
-        <div id="pool-count" class="pool-count"></div>
-      </div>
-
-      <button id="start-game" class="btn btn-big btn-primary" disabled>Start Game</button>
-    </section>
-
-    <!-- ============ GAME ============ -->
-    <section id="screen-game" class="screen">
-      <header class="game-header">
-        <button id="quit-btn" class="quit-btn" aria-label="Quit">✕</button>
-        <div class="turn-indicator">
-          <div class="turn-avatar" id="turn-avatar">?</div>
-          <div class="turn-text">
-            <span id="turn-name" class="turn-name">Player</span>
-            <span id="turn-label" class="turn-label">picks the real one</span>
-          </div>
-        </div>
-        <div class="round-pip" id="round-pip">1/19</div>
-      </header>
-
-      <div class="category-banner" id="category-banner">Everything</div>
-
-      <div class="question-prompt" id="question-prompt">
-        Which one is the <strong>real</strong> story?
-      </div>
-
-      <div id="options" class="options"></div>
-
-      <div id="feedback" class="feedback hidden"></div>
-
+    <div class="story-card">
+      <div id="timer-bar" class="timer-bar hidden"><div id="timer-fill" class="timer-fill"></div></div>
+      <p class="question-prompt">Which one is <strong>real</strong>?</p>
+      <div id="options" class="options" role="group" aria-label="Story options"></div>
+      <div id="feedback" class="feedback hidden" aria-live="polite"></div>
+      <button id="next-btn" class="btn btn-primary btn-big next-btn hidden">Next question →</button>
       <button id="end-btn" class="btn btn-ghost end-btn hidden">End Game</button>
-      <button id="next-btn" class="btn btn-big btn-primary next-btn hidden">Next question →</button>
-    </section>
+    </div>
+  </section>
 
-    <!-- ============ RESULTS ============ -->
-    <section id="screen-results" class="screen">
-      <div class="results-wrap">
-        <div class="trophy">🏆</div>
-        <h2 class="results-title">Final Scores</h2>
-        <div id="results-sub" class="results-sub hidden"></div>
-        <div id="leaderboard" class="leaderboard"></div>
-        <div class="results-actions">
-          <button id="play-again" class="btn btn-primary">Play Again</button>
-          <button id="change-setup" class="btn btn-ghost">New Players</button>
-        </div>
+  <!-- ================= RESULTS ================= -->
+  <section id="screen-results" class="screen">
+    <div class="results-wrap">
+      <div class="trophy" aria-hidden="true">🏆</div>
+      <h2 id="results-title" class="results-title">Final Scores</h2>
+      <p id="results-sub" class="results-sub hidden"></p>
+      <div id="leaderboard" class="leaderboard"></div>
+      <div class="results-actions">
+        <button id="play-again" class="btn btn-primary">Play Again</button>
+        <button id="change-setup" class="btn btn-ghost">Change Setup</button>
       </div>
-    </section>
-  </div>
+    </div>
+  </section>
 
-  <script src="data.js"></script>
-  <script src="app.js"></script>
-  <script>
-    if ("serviceWorker" in navigator) {
-      window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
-    }
-  </script>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("sw.js").catch(() => {});
+  }
+</script>
 </body>
 </html>
