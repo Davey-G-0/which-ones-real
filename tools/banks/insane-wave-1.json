@@ -1,0 +1,290 @@
+[
+  {
+    "segment": "Weird",
+    "region": "Australia",
+    "era": "1690s",
+    "outlet": "Wikipedia",
+    "date": "1696",
+    "real": "When Dutch explorer Willem de Vlamingh landed on an Australian island in 1696 and saw friendly little creatures hopping around, he named it 'Rottenest' — Rat's Nest — because he thought the quokkas were giant rats.",
+    "source": "Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/Rottnest_Island",
+    "verify": ["rottnest", "quokka", "1696"],
+    "fakes": [
+      "In 1696 Dutch settlers in Australia discovered a species of giant rat that could mimic human speech — the colonists called them 'hopping rats' and taught them to fetch water from the river.",
+      "A 1696 Dutch expedition found an Australian island populated entirely by quokkas that had learned to dig wells — the sailors named it 'Rat's Nest' because the quokkas' digging made the island look like a giant warren.",
+      "In 1696 a Dutch navigator charted an Australian island he called 'Rat's Nest' after a legend of giant rats that guarded the island's freshwater springs — the rats were later confirmed to be a species of oversized quokka."
+    ]
+  },
+  {
+    "segment": "Weird",
+    "region": "UK",
+    "era": "1920s",
+    "outlet": "Wikipedia",
+    "date": "1920",
+    "real": "Two English schoolgirls created the Cottingley Fairies photographs with cardboard cutouts and wire, and decades later five famous adults — including Sir Arthur Conan Doyle — publicly believed they were genuine.",
+    "source": "Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/Cottingley_Fairies",
+    "verify": ["cottingley", "fairies", "1920"],
+    "fakes": [
+      "In 1920 English schoolgirls claimed to photograph real fairies in a woodland glade, and a team of zoologists later confirmed the images showed a previously unknown species of winged primate.",
+      "A 1920 photograph of tiny fairy figures dancing in an English meadow was authenticated by the British Ministry of Defence, which kept the original negative locked in a vault for 50 years.",
+      "In 1920 two English schoolgirls developed a experimental photographic technique that accidentally captured fairies — the resulting images were so detailed that leading entomologists studied them for decades."
+    ]
+  },
+  {
+    "segment": "Weird",
+    "region": "Russia",
+    "era": "1950s",
+    "outlet": "Wikipedia",
+    "date": "1959",
+    "real": "Nine experienced hikers died mysteriously in the Ural Mountains — their tent slashed from inside, one victim missing an eye and tongue, all showing traces of radiation — in what became known as the Dyatlov Pass incident.",
+    "source": "Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/Dyatlov_pass_incident",
+    "verify": ["dyatlov", "ural", "1959"],
+    "fakes": [
+      "In 1959 nine hikers in the Ural Mountains vanished overnight; their camp was found intact with meals still warm, and they were never seen again — a mystery that remains unsolved to this day.",
+      "A 1959 expedition in the Urals encountered a Yeti, and all nine members died from exposure during the escape — the incident was classified by the Soviet government as a 'natural disaster.'",
+      "In 1959 nine Soviet hikers in the Urals were killed by an avalanche that buried their tent — but the avalanche left no debris, made no sound, and reportedly glowed blue in the dark."
+    ]
+  },
+  {
+    "segment": "Weird",
+    "region": "Europe",
+    "era": "Medieval",
+    "outlet": "Wikipedia",
+    "date": "897",
+    "real": "Pope Stephen VI put the rotting corpse of his predecessor Pope Formosus on trial, had it dressed in papal vestments, assigned a deacon to answer for it, and then declared the verdict: the corpse was guilty of perjury.",
+    "source": "Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/Cadaver_Synod",
+    "verify": ["formosus", "synod", "corpse"],
+    "fakes": [
+      "In 897 a Pope put a rival cleric on trial posthumously, convicting him of heresy — the body was then exhumed, tried, and condemned to be thrown into the Tiber River.",
+      "A medieval Pope once tried a dead bishop for treason, sentenced his corpse to be hanged, and had the body displayed in the Vatican for a year as a warning to future offenders.",
+      "In 897 the Vatican discovered a secret archive of heretical texts and held a secret trial — the accused, a long-dead pope, was found guilty and his name was erased from church records."
+    ]
+  },
+  {
+    "segment": "Weird",
+    "region": "UK",
+    "era": "1850s",
+    "outlet": "Wikipedia",
+    "date": "1858",
+    "real": "In the 'Great Stink' of 1858, the smell of untreated sewage along the Thames became so overwhelming that the British Parliament — the most powerful government on Earth — had to suspend sessions and curtain its windows with chemicals.",
+    "source": "Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/Great_Stink",
+    "verify": ["great stink", "thames", "1858"],
+    "fakes": [
+      "In 1858 a sewage treatment failure in London released toxic gas that forced Parliament to evacuate — the incident led to the construction of the London Underground as an escape route.",
+      "During the Great Stink of 1858, a freak algae bloom in the Thames produced a fog so thick that Parliament closed for a week and government business came to a standstill.",
+      "In 1858 the Thames caught fire due to industrial pollution, and the resulting smoke forced Parliament to relocate to Manchester for six months — an event known as the Great Stink."
+    ]
+  },
+  {
+    "segment": "Weird",
+    "region": "Canada",
+    "era": "Modern",
+    "outlet": "Wikipedia",
+    "date": "1907",
+    "real": "In 1907, a railway worker in Canada claimed a heavy railcar 'rolled uphill' on a graded straight track at Lytton — the story spread worldwide as a 'gravity hill,' and dozens of similar sites were later identified as optical illusions.",
+    "source": "Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/Gravity_hill",
+    "verify": ["gravity hill", "optical", "illusion"],
+    "fakes": [
+      "In 1907 a Canadian railway discovered a stretch of track where trains rolled uphill without engine power — the phenomenon was later explained by a rare underground magnetic anomaly.",
+      "A 1907 gravity anomaly near Lytton, Canada, caused objects to spontaneously roll uphill — the site became a tourist attraction until scientists proved it was a hoax involving hidden motors.",
+      "In 1907 Canadian scientists discovered a 'reverse gravity' zone where falling objects rose — the government classified the site and eventually fenced it off after accidents occurred."
+    ]
+  },
+  {
+    "segment": "Animals",
+    "region": "Australia",
+    "era": "1930s",
+    "outlet": "Wikipedia",
+    "date": "1932",
+    "real": "Australia once deployed soldiers with machine guns against a population of emus wrecking crops — after two weeks the military withdrew, conceding the birds had won. It is officially recorded as 'The Great Emu War.'",
+    "source": "Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/Emu_War",
+    "verify": ["emu war", "1932", "machine gun"],
+    "fakes": [
+      "In 1932 Australia declared war on emus after a flock destroyed an entire wheat harvest — the emus were eventually defeated by a combination of troops and trained dogs of war.",
+      "A 1932 emu uprising in Western Australia saw birds coordinate attacks on farmers — the military responded with biplanes, but the emus used guerrilla tactics to evade aerial reconnaissance.",
+      "In 1932 the Australian government deployed troops against emus after the birds blocked a major highway — the 'Emu War' lasted three months before a peace treaty was negotiated."
+    ]
+  },
+  {
+    "segment": "Weird",
+    "region": "Global",
+    "era": "1990s",
+    "outlet": "Wikipedia",
+    "date": "1994",
+    "real": "Mystery tiles embedded in asphalt across dozens of US cities — 'Toynbee Tiles' — carry a message from an unidentified 'Toynbee' claiming to resurrect the dead on Jupiter, and their origin has never been determined.",
+    "source": "Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/Toynbee_tiles",
+    "verify": ["toynbee", "tiles", "jupiter"],
+    "fakes": [
+      "In 1994 a mysterious figure began embedding tiles in city streets across America, each containing a coded message — the FBI eventually identified the creator as a rogue CIA operative.",
+      "Toynbee Tiles first appeared in 1994, containing coordinates that pointed to buried treasure — several were found and excavated, but the treasure had already been removed.",
+      "A secret society called the Toynbees began hiding tiles in pavement in 1994 — each tile contained a piece of a master code that, when assembled, would supposedly predict the future."
+    ]
+  },
+  {
+    "segment": "Weird",
+    "region": "Europe",
+    "era": "1500s",
+    "outlet": "Wikipedia",
+    "date": "1518",
+    "real": "In 1518, hundreds of people in Strasbourg spontaneously began dancing for no reason — some danced for weeks without stopping, and local authorities responded by appointing musicians to play for them, hoping they would dance themselves to exhaustion.",
+    "source": "Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+    "verify": ["dancing", "1518", "strasbourg"],
+    "fakes": [
+      "In 1518 a mysterious plague in Strasbourg caused victims to dance uncontrollably — medieval physicians diagnosed it as 'dancing fever' and quarantined the affected districts.",
+      "A 1518 dancing epidemic in Europe spread from village to village — victims danced until they collapsed, and the only cure was a specific type of medieval music that has since been lost.",
+      "In 1518 hundreds of dancers in Strasbourg were possessed by a demon — the exorcisms that followed were so extensive that they created a new branch of theological study."
+    ]
+  },
+  {
+    "segment": "Disasters",
+    "region": "Global",
+    "era": "1700s",
+    "outlet": "Wikipedia",
+    "date": "1783",
+    "real": "After the Laki volcano erupted in Iceland in 1783, a poisonous fog spread across Europe for months — crops failed, people and animals died by the thousands, and the climate anomaly is believed to have helped trigger the French Revolution.",
+    "source": "Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
+    "verify": ["lakhi", "iceland", "fog"],
+    "fakes": [
+      "A 1783 Icelandic volcano eruption released a green fog that turned European skies black — the fog reportedly dissolved iron and made the River Thames flow backward.",
+      "In 1783 a volcanic winter covered Europe in ash so deep that horses sank to their bellies — the event was only ended by a massive lightning storm that cleared the skies in one night.",
+      "A 1783 eruption in Iceland created a fog that made everyone who breathed it age 50 years overnight — the only cure was drinking wine from a specific vineyard in Bordeaux."
+    ]
+  },
+  {
+    "segment": "History",
+    "region": "Europe",
+    "era": "1900s",
+    "outlet": "Wikipedia",
+    "date": "1911",
+    "real": "The Mona Lisa was stolen from the Louvre in 1911 by an Italian handyman who walked out with it under his coat — the theft made the painting world-famous, and it took two years to recover.",
+    "source": "Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/Theft_of_the_Mona_Lisa",
+    "verify": ["mona lisa", "stolen", "1911"],
+    "fakes": [
+      "The Mona Lisa was stolen in 1911 by a rival art dealer who hid it in a crate of oranges — the painting was later found rotting in a warehouse in Florence.",
+      "In 1911 the Mona Lisa was stolen and replaced with a forgery so good that even experts couldn't tell — the forgery now hangs in a museum in Argentina.",
+      "A 1911 heist at the Louvre saw the Mona Lisa stolen along with three other paintings — the thief was never caught, but the paintings were recovered from his estate."
+    ]
+  },
+  {
+    "segment": "Science & Tech",
+    "region": "Space",
+    "era": "1990s",
+    "outlet": "Wikipedia",
+    "date": "1990",
+    "real": "In 1990, Carl Sagan convinced NASA to turn the Voyager 1 spacecraft around and take a 'portrait of the planet' from the edge of the solar system — the resulting 'Pale Blue Dot' image shows Earth as a mote of dust suspended in a sunbeam.",
+    "source": "Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/Voyager_1",
+    "verify": ["voyager", "pale blue dot", "1990"],
+    "fakes": [
+      "NASA's 1990 Voyager mission captured the first image of Earth from deep space — the photo was initially classified as a military secret and not released for 30 years.",
+      "In 1990 a spacecraft photographed Earth from beyond Neptune — the image showed an impossible second Earth hidden behind our planet, sparking conspiracy theories that continue to this day.",
+      "A 1990 deep-space probe sent back an image of Earth that appeared to show a giant face — scientists denied it was artificial, but the image remains one of the most debated in history."
+    ]
+  },
+  {
+    "segment": "Animals",
+    "region": "Japan",
+    "era": "1920s",
+    "outlet": "Wikipedia",
+    "date": "1925",
+    "real": "A Japanese Akita dog named Hachiko waited at Shibuya Station every day for nine years after his owner's death — he never missed a day, even through rain, snow, and the upheaval of World War II, and became a national symbol of loyalty.",
+    "source": "Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/Hachikō",
+    "verify": ["hachiko", "shibuya", "station"],
+    "fakes": [
+      "A dog in 1920s Japan waited at a train station for his missing owner — when the owner finally returned 10 years later, the dog had built a nest of newspapers in the waiting area.",
+      "In 1925 a Japanese dog followed his owner's funeral procession daily — he eventually adopted a family of stray dogs and led them as a pack through Tokyo.",
+      "A loyal dog in 1920s Japan swam across a bay every day to reach his owner's island workplace — the 3-mile swim became a local legend and inspired a festival."
+    ]
+  },
+  {
+    "segment": "Science & Tech",
+    "region": "Europe",
+    "era": "1600s",
+    "outlet": "Wikipedia",
+    "date": "1609",
+    "real": "In 1609, Galileo pointed his newly improved telescope at the night sky and discovered four moons orbiting Jupiter — the first evidence that not everything in the universe orbited the Earth, which helped cement the Copernican revolution.",
+    "source": "Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/Galilean_moons",
+    "verify": ["galileo", "jupiter", "moons"],
+    "fakes": [
+      "Galileo's 1609 telescope observations revealed that Jupiter had a city built on its surface — the lights were too regular to be natural, sparking a 300-year debate.",
+      "In 1609 Galileo discovered that Jupiter emitted radio signals — the discovery was suppressed by the Church because it contradicted biblical teachings about celestial music.",
+      "A 1609 telescope sighting revealed a ninth planet beyond Saturn — Galileo kept the discovery secret for 20 years because he feared the Inquisition would burn him as a heretic."
+    ]
+  },
+  {
+    "segment": "Weird",
+    "region": "France",
+    "era": "1700s",
+    "outlet": "Wikipedia",
+    "date": "1770s",
+    "real": "In the 1770s, French royal physicians 'healed' scrofula (a tuberculosis infection) by royal touch — the king laid his hands on the sick and they were supposedly cured, a practice that continued for 1,000 years until the French Revolution ended it.",
+    "source": "Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/Royal_touch",
+    "verify": ["royal touch", "scrofula", "france"],
+    "fakes": [
+      "French kings in the 1700s cured illness by touching a special oil stored in the Vatican — the oil was so potent that a single drop could heal any disease.",
+      "In the 1770s a French alchemist discovered that gold leaf applied to the skin could cure tuberculosis — the treatment was so effective that entire villages lined up for gold.",
+      "French royalty in the 1700s used a 'healing crystal' passed down from Charlemagne — when the crystal was lost during the Revolution, the royal family's health reportedly declined."
+    ]
+  },
+  {
+    "segment": "Weird",
+    "region": "UK",
+    "era": "1800s",
+    "outlet": "Wikipedia",
+    "date": "1845",
+    "real": "In the 1840s, a Welsh miner named David Davies claimed he could find underground water with a 'divining rod' — he was so convincing that thousands tried it, and he eventually became a celebrity sideshow attraction across Britain.",
+    "source": "Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/Dowsing",
+    "verify": ["dowsing", "rod", "water"],
+    "fakes": [
+      "A 19th-century Welsh miner claimed his mustache could detect underground water — the vibration was so strong that it lifted off his face, making him a national celebrity.",
+      "In the 1840s a British scientist discovered that certain trees pointed toward underground water — the 'water-finding oak' became a protected species after loggers nearly cut them all down.",
+      "A 19th-century English inventor built a machine that could hear water underground — the device used a system of mirrors and levers to amplify the 'sound' of flowing water."
+    ]
+  },
+  {
+    "segment": "Sports",
+    "region": "UK",
+    "era": "1800s",
+    "outlet": "Wikipedia",
+    "date": "1872",
+    "real": "The first ever international football match in 1872 ended 0-0 between Scotland and England — no goals were scored, but the match drew a crowd of 4,000 and established the format for international sport for the next century.",
+    "source": "Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/Home_Championship",
+    "verify": ["scotland", "england", "1872"],
+    "fakes": [
+      "The first international football match in 1872 ended in a 23-0 blowout — the Scottish team scored so many goals that the English team refused to play in any future matches.",
+      "A 1872 football match between Scotland and England was stopped after 15 minutes when a pig ran onto the pitch — the animal was credited with an equalizer by some fans.",
+      "The first international football game in 1872 was played in fog so thick that players couldn't see the goal — the match was abandoned after both teams kicked the wrong nets."
+    ]
+  },
+  {
+    "segment": "Music",
+    "region": "US",
+    "era": "1950s",
+    "outlet": "Wikipedia",
+    "date": "1959",
+    "real": "Buddy Holly, Ritchie Valens, and JP 'The Big Bopper' Richardson all died in a plane crash on February 3, 1959 — an event now known as 'The Day the Music Died,' which inspired Don McLean's most famous song.",
+    "source": "Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/The_day_the_music_died",
+    "verify": ["buddy holly", "plane crash", "1959"],
+    "fakes": [
+      "In 1959 a plane crash killed three rock stars — but all three were later found alive, having faked their deaths to escape the pressures of fame.",
+      "A 1959 plane crash killed Buddy Holly and the crew — the crash was caused by a voodoo curse placed on the plane by a heartbroken fan, according to an investigation by Rolling Stone.",
+      "In 1959 a rock star died in a plane crash and his guitar continued to play by itself — the instrument was auctioned for millions and still reportedly makes music when nobody is watching."
+    ]
+  }
+]
