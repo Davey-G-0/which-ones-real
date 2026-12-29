@@ -1,0 +1,1262 @@
+[
+ {
+  "i": 23,
+  "j": 0,
+  "seg": "History",
+  "real": "26-year-old arrested for smuggling goes on to found the most notorious drug cartel in history",
+  "old": "Colombian authorities arrest a key figure in a drug trafficking case",
+  "gap": 25,
+  "rl": 93,
+  "fl": 68
+ },
+ {
+  "i": 24,
+  "j": 1,
+  "seg": "Music",
+  "real": "New TV channel launches with a single music video — nobody expected it to last",
+  "old": "Music executives debate the future of video-first channels",
+  "gap": 20,
+  "rl": 78,
+  "fl": 58
+ },
+ {
+  "i": 28,
+  "j": 0,
+  "seg": "Sports",
+  "real": "Olympic opening ceremony fields 9,000 performers in front of a sell-out national stadium",
+  "old": "Beijing prepares to host the 2022 Winter Olympics with new venues",
+  "gap": 23,
+  "rl": 88,
+  "fl": 65
+ },
+ {
+  "i": 28,
+  "j": 1,
+  "seg": "Sports",
+  "real": "Olympic opening ceremony fields 9,000 performers in front of a sell-out national stadium",
+  "old": "A documentary explores behind-the-scenes of the 2008 opening ceremony",
+  "gap": 19,
+  "rl": 88,
+  "fl": 69
+ },
+ {
+  "i": 41,
+  "j": 2,
+  "seg": "Animals",
+  "real": "A dog becomes the first living creature sent into orbit — and never comes home",
+  "old": "A museum exhibit commemorates early space program animals",
+  "gap": 21,
+  "rl": 78,
+  "fl": 57
+ },
+ {
+  "i": 44,
+  "j": 1,
+  "seg": "Animals",
+  "real": "A horse runs so fast that jockeys get carried to a record they still can't match",
+  "old": "Breeders eye the offspring of a legendary racehorse for stud",
+  "gap": 20,
+  "rl": 80,
+  "fl": 60
+ },
+ {
+  "i": 46,
+  "j": 0,
+  "seg": "Animals",
+  "real": "A gorilla learns to talk with her hands — and asks what's happening to her dead mother",
+  "old": "A zoo celebrates the 50th anniversary of a famous gorilla program",
+  "gap": 21,
+  "rl": 86,
+  "fl": 65
+ },
+ {
+  "i": 46,
+  "j": 1,
+  "seg": "Animals",
+  "real": "A gorilla learns to talk with her hands — and asks what's happening to her dead mother",
+  "old": "A conservation group highlights progress in gorilla research",
+  "gap": 26,
+  "rl": 86,
+  "fl": 60
+ },
+ {
+  "i": 49,
+  "j": 0,
+  "seg": "Disasters",
+  "real": "A 250-foot wall of molasses barrels bursts and chokes a Boston neighborhood",
+  "old": "Boston fire crews race to save a warehouse full of syrup",
+  "gap": 19,
+  "rl": 75,
+  "fl": 56
+ },
+ {
+  "i": 54,
+  "j": 0,
+  "seg": "Disasters",
+  "real": "A legendary freighter vanishes on Lake Superior with its entire crew in a single storm",
+  "old": "A ship's family members launch a search for the missing vessel",
+  "gap": 24,
+  "rl": 86,
+  "fl": 62
+ },
+ {
+  "i": 58,
+  "j": 1,
+  "seg": "Disasters",
+  "real": "A lake exhales a cloud of carbon dioxide and kills 1,700 people in a single night",
+  "old": "Researchers study the unusual chemistry of the highland lake",
+  "gap": 21,
+  "rl": 81,
+  "fl": 60
+ },
+ {
+  "i": 58,
+  "j": 2,
+  "seg": "Disasters",
+  "real": "A lake exhales a cloud of carbon dioxide and kills 1,700 people in a single night",
+  "old": "Government dispatches teams after mass casualties are reported",
+  "gap": 19,
+  "rl": 81,
+  "fl": 62
+ },
+ {
+  "i": 72,
+  "j": 0,
+  "seg": "Weird",
+  "real": "Two children appear in an English village with green skin — and speak no one's language",
+  "old": "Villagers take in two lost children found at the edge of a forest",
+  "gap": 22,
+  "rl": 87,
+  "fl": 65
+ },
+ {
+  "i": 76,
+  "j": 1,
+  "seg": "Sports",
+  "real": "A retired champion comes out of retirement to beat the heavyweight in the jungle",
+  "old": "Local fans pack the stadium for the world's biggest fight",
+  "gap": 23,
+  "rl": 80,
+  "fl": 57
+ },
+ {
+  "i": 87,
+  "j": 0,
+  "seg": "Science & Tech",
+  "real": "The world braces for a global tech meltdown at midnight — and the computers don't blow up",
+  "old": "Programmers race to fix a date-handling flaw before the new year",
+  "gap": 25,
+  "rl": 89,
+  "fl": 64
+ },
+ {
+  "i": 89,
+  "j": 0,
+  "seg": "Science & Tech",
+  "real": "A company sends thousands of balloons into the stratosphere to give the world Wi-Fi",
+  "old": "A startup tests a fleet of floating transmitters over the ocean",
+  "gap": 20,
+  "rl": 83,
+  "fl": 63
+ },
+ {
+  "i": 103,
+  "j": 2,
+  "seg": "Internet",
+  "real": "A faceless image board becomes the launchpad for memes and internet culture",
+  "old": "Moderators struggle to contain a surge of new subforums",
+  "gap": 20,
+  "rl": 75,
+  "fl": 55
+ },
+ {
+  "i": 108,
+  "j": 1,
+  "seg": "Internet",
+  "real": "A 28-second dance video takes over the entire internet for two weeks",
+  "old": "The trend sweeps social media in a matter of days",
+  "gap": 19,
+  "rl": 68,
+  "fl": 49
+ },
+ {
+  "i": 109,
+  "j": 1,
+  "seg": "Internet",
+  "real": "A single TikTok video turns a 20-year-old into a global star overnight",
+  "old": "Millions of users copy a new viral trend in hours",
+  "gap": 21,
+  "rl": 70,
+  "fl": 49
+ },
+ {
+  "i": 110,
+  "j": 2,
+  "seg": "Music",
+  "real": "Half a million people gather in a muddy field for a three-day music festival",
+  "old": "Local farmers protest the influx of visitors to the farm",
+  "gap": 20,
+  "rl": 76,
+  "fl": 56
+ },
+ {
+  "i": 111,
+  "j": 2,
+  "seg": "Music",
+  "real": "The world watches a benefit concert that raises hundreds of millions for famine",
+  "old": "Fans in two cities watch the same lineup at the same time",
+  "gap": 22,
+  "rl": 79,
+  "fl": 57
+ },
+ {
+  "i": 114,
+  "j": 0,
+  "seg": "Music",
+  "real": "A song becomes the most-viewed video on the internet — and breaks the platform's records",
+  "old": "A reggaeton hit becomes the most-watched clip on the platform",
+  "gap": 27,
+  "rl": 88,
+  "fl": 61
+ },
+ {
+  "i": 118,
+  "j": 1,
+  "seg": "History",
+  "real": "In the final days of WWII, German and American soldiers fight together against the Nazis",
+  "old": "A castle holding prisoners becomes an unlikely battlefield in the war",
+  "gap": 19,
+  "rl": 88,
+  "fl": 69
+ },
+ {
+  "i": 125,
+  "j": 0,
+  "seg": "Music",
+  "real": "An operatic rock song with no chorus becomes one of the most covered tracks ever",
+  "old": "A six-minute song with no chorus becomes a global smash hit",
+  "gap": 21,
+  "rl": 80,
+  "fl": 59
+ },
+ {
+  "i": 130,
+  "j": 2,
+  "seg": "Music",
+  "real": "The frontman of grunge's biggest band dies at 27 — a loss that reshapes a genre",
+  "old": "A musician's untimely passing reshapes an entire music scene",
+  "gap": 19,
+  "rl": 79,
+  "fl": 60
+ },
+ {
+  "i": 166,
+  "j": 0,
+  "seg": "Animals",
+  "real": "A platypus's biology is so strange that scientists at first thought it was a hoax",
+  "old": "A bizarre animal's biology was first thought to be a hoax",
+  "gap": 24,
+  "rl": 81,
+  "fl": 57
+ },
+ {
+  "i": 167,
+  "j": 0,
+  "seg": "Animals",
+  "real": "A whale that sings a different song in each region becomes a subject of study",
+  "old": "Whales in different regions sing distinct, evolving songs",
+  "gap": 20,
+  "rl": 77,
+  "fl": 57
+ },
+ {
+  "i": 172,
+  "j": 0,
+  "seg": "Disasters",
+  "real": "A 245-metre airship ignites mid-landing and effectively ends the passenger-airship era",
+  "old": "A giant airship is brought down by a sudden lightning strike",
+  "gap": 26,
+  "rl": 86,
+  "fl": 60
+ },
+ {
+  "i": 172,
+  "j": 1,
+  "seg": "Disasters",
+  "real": "A 245-metre airship ignites mid-landing and effectively ends the passenger-airship era",
+  "old": "A passenger airship is sabotaged mid-flight and crashes into a city",
+  "gap": 19,
+  "rl": 86,
+  "fl": 67
+ },
+ {
+  "i": 173,
+  "j": 0,
+  "seg": "Disasters",
+  "real": "The dam holds, the mountain behind it doesn't, and an 850-foot wave wipes out a valley town",
+  "old": "A dam burst floods a city and kills thousands in a single night",
+  "gap": 28,
+  "rl": 91,
+  "fl": 63
+ },
+ {
+  "i": 173,
+  "j": 1,
+  "seg": "Disasters",
+  "real": "The dam holds, the mountain behind it doesn't, and an 850-foot wave wipes out a valley town",
+  "old": "A reservoir empties in seconds after an unexplained structural failure",
+  "gap": 21,
+  "rl": 91,
+  "fl": 70
+ },
+ {
+  "i": 175,
+  "j": 0,
+  "seg": "Disasters",
+  "real": "A jetliner loses its entire tail in flight — and somehow stays airborne for 23 minutes",
+  "old": "A plane stays airborne for 23 minutes after losing both wings",
+  "gap": 25,
+  "rl": 86,
+  "fl": 61
+ },
+ {
+  "i": 175,
+  "j": 1,
+  "seg": "Disasters",
+  "real": "A jetliner loses its entire tail in flight — and somehow stays airborne for 23 minutes",
+  "old": "A jetliner is held up in the sky by passengers using parachutes",
+  "gap": 23,
+  "rl": 86,
+  "fl": 63
+ },
+ {
+  "i": 175,
+  "j": 2,
+  "seg": "Disasters",
+  "real": "A jetliner loses its entire tail in flight — and somehow stays airborne for 23 minutes",
+  "old": "A broken aircraft flies itself home on autopilot for an hour",
+  "gap": 26,
+  "rl": 86,
+  "fl": 60
+ },
+ {
+  "i": 176,
+  "j": 2,
+  "seg": "Disasters",
+  "real": "A factory's chemical waste turns a fishing town into a public-health catastrophe",
+  "old": "A chemical plant leak causes an entire town to lose its hair",
+  "gap": 20,
+  "rl": 80,
+  "fl": 60
+ },
+ {
+  "i": 177,
+  "j": 2,
+  "seg": "Disasters",
+  "real": "A wooden dam gives way and a 60-foot wall of water erases a boomtown in minutes",
+  "old": "A dam bursts and a floodplain disappears in under an hour",
+  "gap": 22,
+  "rl": 79,
+  "fl": 57
+ },
+ {
+  "i": 178,
+  "j": 1,
+  "seg": "Disasters",
+  "real": "2,750 tonnes of ammonium nitrate, sitting in a port for six years, levels a city",
+  "old": "A warehouse of fireworks detonates and levels a neighborhood",
+  "gap": 20,
+  "rl": 80,
+  "fl": 60
+ },
+ {
+  "i": 178,
+  "j": 2,
+  "seg": "Disasters",
+  "real": "2,750 tonnes of ammonium nitrate, sitting in a port for six years, levels a city",
+  "old": "A port explosion turns a city into a war zone in seconds",
+  "gap": 24,
+  "rl": 80,
+  "fl": 56
+ },
+ {
+  "i": 179,
+  "j": 2,
+  "seg": "Disasters",
+  "real": "A chemical plant glitch leaks a toxic compound and turns a small town into a case study",
+  "old": "A plant malfunction releases a gas that turns the sky red",
+  "gap": 30,
+  "rl": 87,
+  "fl": 57
+ },
+ {
+  "i": 180,
+  "j": 2,
+  "seg": "Disasters",
+  "real": "An ageing oil tanker splits in two off the coast and coats thousands of miles of beach",
+  "old": "A freight ship's cargo of fuel explodes and sinks the vessel",
+  "gap": 26,
+  "rl": 86,
+  "fl": 60
+ },
+ {
+  "i": 181,
+  "j": 0,
+  "seg": "Disasters",
+  "real": "A supertanker runs aground and dumps 11 million gallons into a pristine bay",
+  "old": "A supertanker leaks an entire cargo into a protected bay",
+  "gap": 19,
+  "rl": 75,
+  "fl": 56
+ },
+ {
+  "i": 182,
+  "j": 0,
+  "seg": "Disasters",
+  "real": "A 'small' mechanical failure at a nuclear plant becomes America's most serious nuclear accident",
+  "old": "A nuclear plant suffers a 'minor' glitch that becomes a major accident",
+  "gap": 25,
+  "rl": 95,
+  "fl": 70
+ },
+ {
+  "i": 183,
+  "j": 1,
+  "seg": "Disasters",
+  "real": "A tanker runs aground and a gale turns a spill into Britain's worst oil disaster",
+  "old": "A single ship's spill covers thousands of miles of shoreline",
+  "gap": 20,
+  "rl": 80,
+  "fl": 60
+ },
+ {
+  "i": 184,
+  "j": 1,
+  "seg": "Sports",
+  "real": "A Black sprinter wins four golds in Berlin and humbles the host nation's ideology",
+  "old": "A sprinter from a rival country outshines the entire host team",
+  "gap": 19,
+  "rl": 81,
+  "fl": 62
+ },
+ {
+  "i": 184,
+  "j": 2,
+  "seg": "Sports",
+  "real": "A Black sprinter wins four golds in Berlin and humbles the host nation's ideology",
+  "old": "A track star's gold-medal run is still unbroken 80 years later",
+  "gap": 19,
+  "rl": 81,
+  "fl": 62
+ },
+ {
+  "i": 185,
+  "j": 0,
+  "seg": "Sports",
+  "real": "Two American sprinters raise gloved fists on the podium to protest racial inequality",
+  "old": "Two athletes make a silent protest during a medal ceremony",
+  "gap": 26,
+  "rl": 84,
+  "fl": 58
+ },
+ {
+  "i": 187,
+  "j": 0,
+  "seg": "Sports",
+  "real": "A team of college players and amateurs defeats the Olympic gold-medal favourites",
+  "old": "An amateur team defeats the world's best in a gold-medal game",
+  "gap": 19,
+  "rl": 80,
+  "fl": 61
+ },
+ {
+  "i": 187,
+  "j": 1,
+  "seg": "Sports",
+  "real": "A team of college players and amateurs defeats the Olympic gold-medal favourites",
+  "old": "A 10-1 underdog wins an Olympic final on the final buzzer",
+  "gap": 23,
+  "rl": 80,
+  "fl": 57
+ },
+ {
+  "i": 187,
+  "j": 2,
+  "seg": "Sports",
+  "real": "A team of college players and amateurs defeats the Olympic gold-medal favourites",
+  "old": "A group of college players shocks the reigning champions",
+  "gap": 24,
+  "rl": 80,
+  "fl": 56
+ },
+ {
+  "i": 188,
+  "j": 2,
+  "seg": "Sports",
+  "real": "The 100m world-record holder is stripped of his gold after a positive test",
+  "old": "An Olympic record is broken and then erased within days",
+  "gap": 19,
+  "rl": 74,
+  "fl": 55
+ },
+ {
+  "i": 189,
+  "j": 2,
+  "seg": "Sports",
+  "real": "A 99,000-strong home crowd goes silent as their team loses the World Cup in a single match",
+  "old": "A stadium of 100,000 falls silent after a final-whistle defeat",
+  "gap": 28,
+  "rl": 90,
+  "fl": 62
+ },
+ {
+  "i": 190,
+  "j": 0,
+  "seg": "Sports",
+  "real": "A basketball player scores 100 points in a single game — a record no one has matched in 60 years",
+  "old": "A single-game scoring record of 100 points still stands after 60 years",
+  "gap": 26,
+  "rl": 96,
+  "fl": 70
+ },
+ {
+  "i": 190,
+  "j": 2,
+  "seg": "Sports",
+  "real": "A basketball player scores 100 points in a single game — a record no one has matched in 60 years",
+  "old": "A one-game scoring mark has never been broken in professional sports",
+  "gap": 28,
+  "rl": 96,
+  "fl": 68
+ },
+ {
+  "i": 194,
+  "j": 0,
+  "seg": "Sports",
+  "real": "A 21-year-old wins his first Masters by 12 strokes, then falls through the 'tiger-wood hole'",
+  "old": "A 21-year-old wins a major golf championship by a record margin",
+  "gap": 29,
+  "rl": 92,
+  "fl": 63
+ },
+ {
+  "i": 206,
+  "j": 1,
+  "seg": "Science & Tech",
+  "real": "A CERN physicist proposes a 'mesh' of hypertext documents — and gives it away for free",
+  "old": "A hypertext system becomes the backbone of the modern internet",
+  "gap": 24,
+  "rl": 86,
+  "fl": 62
+ },
+ {
+  "i": 208,
+  "j": 1,
+  "seg": "Science & Tech",
+  "real": "A 100-billion-dollar particle collider confirms the particle that gives mass to everything",
+  "old": "A 2012 discovery completes the Standard Model of particle physics",
+  "gap": 25,
+  "rl": 90,
+  "fl": 65
+ },
+ {
+  "i": 209,
+  "j": 1,
+  "seg": "Weird",
+  "real": "A coal-seam fire started in 1962 is still burning under a Pennsylvania town — 60+ years later",
+  "old": "An underground fire is still burning under a Pennsylvania town today",
+  "gap": 25,
+  "rl": 93,
+  "fl": 68
+ },
+ {
+  "i": 209,
+  "j": 2,
+  "seg": "Weird",
+  "real": "A coal-seam fire started in 1962 is still burning under a Pennsylvania town — 60+ years later",
+  "old": "A coal-seam fire so persistent it forced the evacuation of a whole town",
+  "gap": 22,
+  "rl": 93,
+  "fl": 71
+ },
+ {
+  "i": 213,
+  "j": 0,
+  "seg": "Weird",
+  "real": "A 1939 World's Fair builds a full-scale working city — with real traffic and a fake future",
+  "old": "A World's Fair builds a miniature working city with real traffic",
+  "gap": 26,
+  "rl": 90,
+  "fl": 64
+ },
+ {
+  "i": 213,
+  "j": 1,
+  "seg": "Weird",
+  "real": "A 1939 World's Fair builds a full-scale working city — with real traffic and a fake future",
+  "old": "A 1939 expo creates a fake future with a full-scale model city",
+  "gap": 28,
+  "rl": 90,
+  "fl": 62
+ },
+ {
+  "i": 213,
+  "j": 2,
+  "seg": "Weird",
+  "real": "A 1939 World's Fair builds a full-scale working city — with real traffic and a fake future",
+  "old": "A single fair draws over 30 million visitors across two runs",
+  "gap": 30,
+  "rl": 90,
+  "fl": 60
+ },
+ {
+  "i": 216,
+  "j": 1,
+  "seg": "Weird",
+  "real": "Two Cambridge men fooled the Royal Navy into saluting a fake Abyssinian royal delegation",
+  "old": "A practical joke fools naval officers into hosting fake royalty",
+  "gap": 25,
+  "rl": 88,
+  "fl": 63
+ },
+ {
+  "i": 216,
+  "j": 2,
+  "seg": "Weird",
+  "real": "Two Cambridge men fooled the Royal Navy into saluting a fake Abyssinian royal delegation",
+  "old": "Two men cross-dress to sneak a boarding party past a warship",
+  "gap": 28,
+  "rl": 88,
+  "fl": 60
+ },
+ {
+  "i": 217,
+  "j": 0,
+  "seg": "Weird",
+  "real": "A made-up 'secret society' of telepathic, alien-informed Greeks became a real conspiracy movement",
+  "old": "A novel's fictional cult gets taken seriously by a fringe following",
+  "gap": 30,
+  "rl": 97,
+  "fl": 67
+ },
+ {
+  "i": 217,
+  "j": 1,
+  "seg": "Weird",
+  "real": "A made-up 'secret society' of telepathic, alien-informed Greeks became a real conspiracy movement",
+  "old": "A book invents a brotherhood of gifted people who gain real believers",
+  "gap": 28,
+  "rl": 97,
+  "fl": 69
+ },
+ {
+  "i": 219,
+  "j": 0,
+  "seg": "Weird",
+  "real": "A dead nobleman's 'one-of-a-kind' library of 52 unique books was a 19th-century auction scam",
+  "old": "A rare-book auction listing for a fictional collector fools librarians",
+  "gap": 22,
+  "rl": 92,
+  "fl": 70
+ },
+ {
+  "i": 219,
+  "j": 1,
+  "seg": "Weird",
+  "real": "A dead nobleman's 'one-of-a-kind' library of 52 unique books was a 19th-century auction scam",
+  "old": "A catalogue of supposedly unique manuscripts is revealed as a con",
+  "gap": 27,
+  "rl": 92,
+  "fl": 65
+ },
+ {
+  "i": 219,
+  "j": 2,
+  "seg": "Weird",
+  "real": "A dead nobleman's 'one-of-a-kind' library of 52 unique books was a 19th-century auction scam",
+  "old": "Booksellers are duped by a phantom estate of one-copy-only titles",
+  "gap": 27,
+  "rl": 92,
+  "fl": 65
+ },
+ {
+  "i": 220,
+  "j": 2,
+  "seg": "Weird",
+  "real": "An 1874 'scientific sensation' claimed telegraph cables were pulling the Earth toward the Sun",
+  "old": "A sensational 1800s article warns of catastrophe from a modern invention",
+  "gap": 21,
+  "rl": 93,
+  "fl": 72
+ },
+ {
+  "i": 221,
+  "j": 0,
+  "seg": "Weird",
+  "real": "A 'prehistoric' stone with a 1752 book's alphabet on it fooled archaeologists for a century",
+  "old": "An inscribed mound artifact is shown to copy a modern printed text",
+  "gap": 25,
+  "rl": 91,
+  "fl": 66
+ },
+ {
+  "i": 221,
+  "j": 1,
+  "seg": "Weird",
+  "real": "A 'prehistoric' stone with a 1752 book's alphabet on it fooled archaeologists for a century",
+  "old": "A 'lost' writing system on a stone turns out to come from a book",
+  "gap": 27,
+  "rl": 91,
+  "fl": 64
+ },
+ {
+  "i": 221,
+  "j": 2,
+  "seg": "Weird",
+  "real": "A 'prehistoric' stone with a 1752 book's alphabet on it fooled archaeologists for a century",
+  "old": "An ancient-looking disc is proven to be a 19th-century forgery",
+  "gap": 29,
+  "rl": 91,
+  "fl": 62
+ },
+ {
+  "i": 223,
+  "j": 2,
+  "seg": "Weird",
+  "real": "A 'great cyclone' that supposedly hit Bombay in 1882 is cited in papers but never happened",
+  "old": "A disaster cited in research turns out to have no documentary evidence",
+  "gap": 20,
+  "rl": 90,
+  "fl": 70
+ },
+ {
+  "i": 225,
+  "j": 0,
+  "seg": "Weird",
+  "real": "A 'talking mongoose' that spoke to one family (but never the press) became a tabloid sensation",
+  "old": "A pet that 'talks' to one owner but not outsiders is declared a hoax",
+  "gap": 26,
+  "rl": 94,
+  "fl": 68
+ },
+ {
+  "i": 225,
+  "j": 1,
+  "seg": "Weird",
+  "real": "A 'talking mongoose' that spoke to one family (but never the press) became a tabloid sensation",
+  "old": "A family's animal companion draws tabloid interest before being debunked",
+  "gap": 22,
+  "rl": 94,
+  "fl": 72
+ },
+ {
+  "i": 236,
+  "j": 2,
+  "seg": "Sports",
+  "real": "A plot to attack the 1998 World Cup included crashing a hijacked plane into a French nuclear plant",
+  "old": "Investigators link a hijack plan to a high-profile football tournament",
+  "gap": 28,
+  "rl": 98,
+  "fl": 70
+ },
+ {
+  "i": 237,
+  "j": 0,
+  "seg": "Sports",
+  "real": "A computer programmer rigged a horse-race bet to trigger a $3 million Pick 6 jackpot",
+  "old": "A bettor uses inside knowledge to set up a huge multi-race payout",
+  "gap": 19,
+  "rl": 84,
+  "fl": 65
+ },
+ {
+  "i": 239,
+  "j": 0,
+  "seg": "Sports",
+  "real": "England beat Pakistan by forfeit after Pakistan refused to return to the field over ball-tampering",
+  "old": "A team loses a match by forfeit after refusing to resume play over a ruling",
+  "gap": 23,
+  "rl": 98,
+  "fl": 75
+ },
+ {
+  "i": 239,
+  "j": 1,
+  "seg": "Sports",
+  "real": "England beat Pakistan by forfeit after Pakistan refused to return to the field over ball-tampering",
+  "old": "Umpires end a game early when one side walks off the field in protest",
+  "gap": 29,
+  "rl": 98,
+  "fl": 69
+ },
+ {
+  "i": 239,
+  "j": 2,
+  "seg": "Sports",
+  "real": "England beat Pakistan by forfeit after Pakistan refused to return to the field over ball-tampering",
+  "old": "A test match is awarded to one team after the other refuses to take the field",
+  "gap": 21,
+  "rl": 98,
+  "fl": 77
+ },
+ {
+  "i": 240,
+  "j": 1,
+  "seg": "Sports",
+  "real": "A 1960s college-basketball gambling ring had future NBA Hall of Famers banned from the league",
+  "old": "A fixer ring connected to organized crime is exposed in amateur basketball",
+  "gap": 19,
+  "rl": 93,
+  "fl": 74
+ },
+ {
+  "i": 242,
+  "j": 1,
+  "seg": "Sports",
+  "real": "Four sumo wrestlers were fired over a cannabis scandal, and the association's chairman resigned",
+  "old": "The head of a sports body resigns to take blame for a members' scandal",
+  "gap": 25,
+  "rl": 95,
+  "fl": 70
+ },
+ {
+  "i": 242,
+  "j": 2,
+  "seg": "Sports",
+  "real": "Four sumo wrestlers were fired over a cannabis scandal, and the association's chairman resigned",
+  "old": "A series of positive drug tests forces a historic change in a sport's rules",
+  "gap": 20,
+  "rl": 95,
+  "fl": 75
+ },
+ {
+  "i": 243,
+  "j": 2,
+  "seg": "Sports",
+  "real": "The 1877 Louisville Grays took a bribe to lose, and four players were banned for life",
+  "old": "An early professional team's games are ruled to have been sold off",
+  "gap": 19,
+  "rl": 85,
+  "fl": 66
+ },
+ {
+  "i": 248,
+  "j": 0,
+  "seg": "Science & Tech",
+  "real": "Henri Coandă built a propeller-less 'jet-like' aircraft in 1910, decades before the jet engine",
+  "old": "An early aircraft without a propeller draws attention at an aviation show",
+  "gap": 21,
+  "rl": 94,
+  "fl": 73
+ },
+ {
+  "i": 248,
+  "j": 1,
+  "seg": "Science & Tech",
+  "real": "Henri Coandă built a propeller-less 'jet-like' aircraft in 1910, decades before the jet engine",
+  "old": "A 1910s inventor claims his ducted-fan machine was a jet-engine precursor",
+  "gap": 21,
+  "rl": 94,
+  "fl": 73
+ },
+ {
+  "i": 252,
+  "j": 0,
+  "seg": "History",
+  "real": "A carpenter who found 'Viking' runestones in Maine secretly reburied them when the state claimed them",
+  "old": "A finder of 'ancient' artifacts hides them after officials claim ownership",
+  "gap": 27,
+  "rl": 101,
+  "fl": 74
+ },
+ {
+  "i": 252,
+  "j": 2,
+  "seg": "History",
+  "real": "A carpenter who found 'Viking' runestones in Maine secretly reburied them when the state claimed them",
+  "old": "A disputed runic find vanishes after its discoverer is told to hand it over",
+  "gap": 26,
+  "rl": 101,
+  "fl": 75
+ },
+ {
+  "i": 254,
+  "j": 0,
+  "seg": "History",
+  "real": "The 1920s 'Glozel' find claimed to prove an advanced prehistoric civilization was largely a forgery",
+  "old": "A trove of 'advanced' prehistoric objects is shown to be mostly modern forgeries",
+  "gap": 19,
+  "rl": 99,
+  "fl": 80
+ },
+ {
+  "i": 254,
+  "j": 1,
+  "seg": "History",
+  "real": "The 1920s 'Glozel' find claimed to prove an advanced prehistoric civilization was largely a forgery",
+  "old": "A sensational archaeological find from a small village is debunked as a hoax",
+  "gap": 23,
+  "rl": 99,
+  "fl": 76
+ },
+ {
+  "i": 255,
+  "j": 0,
+  "seg": "History",
+  "real": "The Getty paid $10 million for a '2,400-year-old' Greek statue that is now believed to be a forgery",
+  "old": "A museum's $10 million ancient statue is re-evaluated and likely faked",
+  "gap": 29,
+  "rl": 99,
+  "fl": 70
+ },
+ {
+  "i": 255,
+  "j": 1,
+  "seg": "History",
+  "real": "The Getty paid $10 million for a '2,400-year-old' Greek statue that is now believed to be a forgery",
+  "old": "A celebrated classical sculpture's authenticity unravels over a decade",
+  "gap": 29,
+  "rl": 99,
+  "fl": 70
+ },
+ {
+  "i": 255,
+  "j": 2,
+  "seg": "History",
+  "real": "The Getty paid $10 million for a '2,400-year-old' Greek statue that is now believed to be a forgery",
+  "old": "A top museum's headline antiquity purchase is later called a modern forgery",
+  "gap": 24,
+  "rl": 99,
+  "fl": 75
+ },
+ {
+  "i": 261,
+  "j": 2,
+  "seg": "Sports",
+  "real": "An American claims he was trained as a ninja and won a secret tournament in Japan",
+  "old": "A martial artist opens a school teaching a rare fighting style",
+  "gap": 19,
+  "rl": 81,
+  "fl": 62
+ },
+ {
+  "i": 263,
+  "j": 2,
+  "seg": "Science & Tech",
+  "real": "A doctor claims water remembers substances long diluted away — and a top journal publishes it",
+  "old": "The paper's author claims the effect persists at a 10-to-1 dilution ratio",
+  "gap": 20,
+  "rl": 93,
+  "fl": 73
+ },
+ {
+  "i": 266,
+  "j": 1,
+  "seg": "Science & Tech",
+  "real": "A German-American claims he flew two years before the Wright Brothers — and historians still fight about it",
+  "old": "A rival claims a similar feat in 1905, and neither account can be verified",
+  "gap": 33,
+  "rl": 107,
+  "fl": 74
+ },
+ {
+  "i": 267,
+  "j": 0,
+  "seg": "Disasters",
+  "real": "A Soviet missile ignites on the launch pad — and the government buries the story for decades",
+  "old": "A test range reports an engine malfunction during pre-flight checks",
+  "gap": 25,
+  "rl": 92,
+  "fl": 67
+ },
+ {
+  "i": 268,
+  "j": 2,
+  "seg": "Disasters",
+  "real": "A shortcut on a chemical plant pipe ends in one of Britain's worst industrial disasters",
+  "old": "A company unveils upgraded safety systems at a chemical works",
+  "gap": 26,
+  "rl": 87,
+  "fl": 61
+ },
+ {
+  "i": 273,
+  "j": 0,
+  "seg": "Weird",
+  "real": "When Dutch explorer Willem de Vlamingh landed on an Australian island in 1696 and saw friendly little creatures hopping around, he named it 'Rottenest' — Rat's Nest — because he thought the quokkas were giant rats.",
+  "old": "In 1696 Dutch settlers in Australia found giant rats that mimicked human speech — colonists called them 'hopping rats' and taught them to fetch water",
+  "gap": 65,
+  "rl": 214,
+  "fl": 149
+ },
+ {
+  "i": 274,
+  "j": 0,
+  "seg": "Weird",
+  "real": "Nine experienced hikers died mysteriously in the Ural Mountains — their tent slashed from inside, one victim missing an eye and tongue, all showing traces of radiation — in what became known as the Dyatlov Pass incident.",
+  "old": "In 1959 nine hikers in the Urals vanished overnight; their camp was intact with warm meals, and they were never seen again",
+  "gap": 98,
+  "rl": 220,
+  "fl": 122
+ },
+ {
+  "i": 274,
+  "j": 1,
+  "seg": "Weird",
+  "real": "Nine experienced hikers died mysteriously in the Ural Mountains — their tent slashed from inside, one victim missing an eye and tongue, all showing traces of radiation — in what became known as the Dyatlov Pass incident.",
+  "old": "Nine hikers died in the Urals in 1959 — tent slashed from inside, one missing an eye and tongue, traces of radiation",
+  "gap": 104,
+  "rl": 220,
+  "fl": 116
+ },
+ {
+  "i": 274,
+  "j": 2,
+  "seg": "Weird",
+  "real": "Nine experienced hikers died mysteriously in the Ural Mountains — their tent slashed from inside, one victim missing an eye and tongue, all showing traces of radiation — in what became known as the Dyatlov Pass incident.",
+  "old": "Nine Soviet hikers were killed when an avalanche buried their tent — but it left no debris, made no sound, glowed blue",
+  "gap": 102,
+  "rl": 220,
+  "fl": 118
+ },
+ {
+  "i": 275,
+  "j": 0,
+  "seg": "Weird",
+  "real": "In 1907, a railway worker in Canada claimed a heavy railcar 'rolled uphill' on a graded straight track at Lytton — the story spread worldwide as a 'gravity hill,' and dozens of similar sites were later identified as optical illusions.",
+  "old": "In 1907 a Canadian railway found track where trains rolled uphill without engine power — explained by magnetic anomaly",
+  "gap": 116,
+  "rl": 234,
+  "fl": 118
+ },
+ {
+  "i": 275,
+  "j": 1,
+  "seg": "Weird",
+  "real": "In 1907, a railway worker in Canada claimed a heavy railcar 'rolled uphill' on a graded straight track at Lytton — the story spread worldwide as a 'gravity hill,' and dozens of similar sites were later identified as optical illusions.",
+  "old": "A 1907 gravity anomaly near Lytton caused objects to roll uphill — a tourist site until scientists proved hidden motors",
+  "gap": 115,
+  "rl": 234,
+  "fl": 119
+ },
+ {
+  "i": 275,
+  "j": 2,
+  "seg": "Weird",
+  "real": "In 1907, a railway worker in Canada claimed a heavy railcar 'rolled uphill' on a graded straight track at Lytton — the story spread worldwide as a 'gravity hill,' and dozens of similar sites were later identified as optical illusions.",
+  "old": "In 1907 Canadian scientists found a 'reverse gravity' zone where falling objects rose — the site was fenced after accidents",
+  "gap": 111,
+  "rl": 234,
+  "fl": 123
+ },
+ {
+  "i": 276,
+  "j": 0,
+  "seg": "History",
+  "real": "The Mona Lisa was stolen from the Louvre in 1911 by an Italian handyman who walked out with it under his coat — the theft made the painting world-famous, and it took two years to recover.",
+  "old": "The Mona Lisa was stolen in 1911 by a rival dealer who hid it in a crate of oranges — found rotting in a Florence warehouse",
+  "gap": 64,
+  "rl": 187,
+  "fl": 123
+ },
+ {
+  "i": 276,
+  "j": 1,
+  "seg": "History",
+  "real": "The Mona Lisa was stolen from the Louvre in 1911 by an Italian handyman who walked out with it under his coat — the theft made the painting world-famous, and it took two years to recover.",
+  "old": "In 1911 the Mona Lisa was stolen and replaced with a forgery so good experts couldn't tell — it hangs in Argentina now",
+  "gap": 69,
+  "rl": 187,
+  "fl": 118
+ },
+ {
+  "i": 276,
+  "j": 2,
+  "seg": "History",
+  "real": "The Mona Lisa was stolen from the Louvre in 1911 by an Italian handyman who walked out with it under his coat — the theft made the painting world-famous, and it took two years to recover.",
+  "old": "A 1911 heist at the Louvre saw the Mona Lisa stolen along with three other paintings — the thief was never caught, but the paintings were recovered from his estate.",
+  "gap": 23,
+  "rl": 187,
+  "fl": 164
+ },
+ {
+  "i": 277,
+  "j": 0,
+  "seg": "Animals",
+  "real": "A Japanese Akita dog named Hachiko waited at Shibuya Station every day for nine years after his owner's death — he never missed a day, even through rain, snow, and the upheaval of World War II, and became a national symbol of loyalty.",
+  "old": "A dog in 1920s Japan waited at a station for his missing owner — when the owner returned 10 years later the dog had a nest",
+  "gap": 112,
+  "rl": 234,
+  "fl": 122
+ },
+ {
+  "i": 277,
+  "j": 1,
+  "seg": "Animals",
+  "real": "A Japanese Akita dog named Hachiko waited at Shibuya Station every day for nine years after his owner's death — he never missed a day, even through rain, snow, and the upheaval of World War II, and became a national symbol of loyalty.",
+  "old": "In 1925 a Japanese dog followed his owner's funeral procession daily — he later led a pack of strays through Tokyo",
+  "gap": 120,
+  "rl": 234,
+  "fl": 114
+ },
+ {
+  "i": 277,
+  "j": 2,
+  "seg": "Animals",
+  "real": "A Japanese Akita dog named Hachiko waited at Shibuya Station every day for nine years after his owner's death — he never missed a day, even through rain, snow, and the upheaval of World War II, and became a national symbol of loyalty.",
+  "old": "A loyal dog in 1920s Japan swam across a bay daily to reach his owner's island workplace — the 3-mile swim became legend",
+  "gap": 114,
+  "rl": 234,
+  "fl": 120
+ },
+ {
+  "i": 278,
+  "j": 0,
+  "seg": "Science & Tech",
+  "real": "In 1609, Galileo pointed his newly improved telescope at the night sky and discovered four moons orbiting Jupiter — the first evidence that not everything in the universe orbited the Earth, which helped cement the Copernican revolution.",
+  "old": "Galileo's 1609 telescope revealed Jupiter had a city on its surface — lights too regular to be natural, sparking debate",
+  "gap": 117,
+  "rl": 236,
+  "fl": 119
+ },
+ {
+  "i": 278,
+  "j": 1,
+  "seg": "Science & Tech",
+  "real": "In 1609, Galileo pointed his newly improved telescope at the night sky and discovered four moons orbiting Jupiter — the first evidence that not everything in the universe orbited the Earth, which helped cement the Copernican revolution.",
+  "old": "In 1609 Galileo found Jupiter emitted radio signals — suppressed by the Church as contradicting celestial music",
+  "gap": 125,
+  "rl": 236,
+  "fl": 111
+ },
+ {
+  "i": 278,
+  "j": 2,
+  "seg": "Science & Tech",
+  "real": "In 1609, Galileo pointed his newly improved telescope at the night sky and discovered four moons orbiting Jupiter — the first evidence that not everything in the universe orbited the Earth, which helped cement the Copernican revolution.",
+  "old": "A 1609 sighting revealed a ninth planet beyond Saturn — Galileo kept it secret 20 years, fearing the Inquisition",
+  "gap": 124,
+  "rl": 236,
+  "fl": 112
+ },
+ {
+  "i": 279,
+  "j": 0,
+  "seg": "Weird",
+  "real": "In the 1770s, French royal physicians 'healed' scrofula (a tuberculosis infection) by royal touch — the king laid his hands on the sick and they were supposedly cured, a practice that continued for 1,000 years until the French Revolution ended it.",
+  "old": "French kings in the 1700s cured illness by touching oil stored in the Vatican — a single drop could heal any disease",
+  "gap": 131,
+  "rl": 247,
+  "fl": 116
+ },
+ {
+  "i": 279,
+  "j": 1,
+  "seg": "Weird",
+  "real": "In the 1770s, French royal physicians 'healed' scrofula (a tuberculosis infection) by royal touch — the king laid his hands on the sick and they were supposedly cured, a practice that continued for 1,000 years until the French Revolution ended it.",
+  "old": "In the 1770s a French alchemist found gold leaf on skin could cure tuberculosis — entire villages lined up for gold",
+  "gap": 132,
+  "rl": 247,
+  "fl": 115
+ },
+ {
+  "i": 279,
+  "j": 2,
+  "seg": "Weird",
+  "real": "In the 1770s, French royal physicians 'healed' scrofula (a tuberculosis infection) by royal touch — the king laid his hands on the sick and they were supposedly cured, a practice that continued for 1,000 years until the French Revolution ended it.",
+  "old": "French royalty used a 'healing crystal' from Charlemagne — when lost during the Revolution, royal health declined",
+  "gap": 134,
+  "rl": 247,
+  "fl": 113
+ },
+ {
+  "i": 280,
+  "j": 0,
+  "seg": "Weird",
+  "real": "In the 1840s, a Welsh miner named David Davies claimed he could find underground water with a 'divining rod' — he was so convincing that thousands tried it, and he eventually became a celebrity sideshow attraction across Britain.",
+  "old": "A 19th-century Welsh miner claimed his mustache detected underground water — the vibration lifted off his face",
+  "gap": 119,
+  "rl": 229,
+  "fl": 110
+ },
+ {
+  "i": 280,
+  "j": 1,
+  "seg": "Weird",
+  "real": "In the 1840s, a Welsh miner named David Davies claimed he could find underground water with a 'divining rod' — he was so convincing that thousands tried it, and he eventually became a celebrity sideshow attraction across Britain.",
+  "old": "In the 1840s a British scientist found trees that pointed toward water — the 'water-finding oak' was nearly logged out",
+  "gap": 111,
+  "rl": 229,
+  "fl": 118
+ },
+ {
+  "i": 280,
+  "j": 2,
+  "seg": "Weird",
+  "real": "In the 1840s, a Welsh miner named David Davies claimed he could find underground water with a 'divining rod' — he was so convincing that thousands tried it, and he eventually became a celebrity sideshow attraction across Britain.",
+  "old": "A 19th-century English inventor built a machine that could hear water underground using mirrors and levers",
+  "gap": 123,
+  "rl": 229,
+  "fl": 106
+ },
+ {
+  "i": 281,
+  "j": 0,
+  "seg": "Sports",
+  "real": "The first ever international football match in 1872 ended 0-0 between Scotland and England — no goals were scored, but the match drew a crowd of 4,000 and established the format for international sport for the next century.",
+  "old": "The first international football match in 1872 ended 23-0 — the Scots scored so many the English refused future matches",
+  "gap": 104,
+  "rl": 223,
+  "fl": 119
+ },
+ {
+  "i": 281,
+  "j": 1,
+  "seg": "Sports",
+  "real": "The first ever international football match in 1872 ended 0-0 between Scotland and England — no goals were scored, but the match drew a crowd of 4,000 and established the format for international sport for the next century.",
+  "old": "An 1872 match between Scotland and England was stopped after 15 minutes when a pig ran on — credited with an equalizer",
+  "gap": 105,
+  "rl": 223,
+  "fl": 118
+ },
+ {
+  "i": 281,
+  "j": 2,
+  "seg": "Sports",
+  "real": "The first ever international football match in 1872 ended 0-0 between Scotland and England — no goals were scored, but the match drew a crowd of 4,000 and established the format for international sport for the next century.",
+  "old": "The first international game in 1872 was played in fog so thick players couldn't see the goal — both kicked wrong nets",
+  "gap": 105,
+  "rl": 223,
+  "fl": 118
+ },
+ {
+  "i": 282,
+  "j": 0,
+  "seg": "Music",
+  "real": "Buddy Holly, Ritchie Valens, and JP 'The Big Bopper' Richardson all died in a plane crash on February 3, 1959 — an event now known as 'The Day the Music Died,' which inspired Don McLean's most famous song.",
+  "old": "In 1959 a plane crash killed three rock stars — but all three were later found alive, having faked deaths to escape fame",
+  "gap": 85,
+  "rl": 205,
+  "fl": 120
+ },
+ {
+  "i": 282,
+  "j": 1,
+  "seg": "Music",
+  "real": "Buddy Holly, Ritchie Valens, and JP 'The Big Bopper' Richardson all died in a plane crash on February 3, 1959 — an event now known as 'The Day the Music Died,' which inspired Don McLean's most famous song.",
+  "old": "A 1959 plane crash killed Buddy Holly and the crew — the crash was caused by a voodoo curse placed on the plane by a heartbroken fan, according to an investigation by Rolling Stone.",
+  "gap": 24,
+  "rl": 205,
+  "fl": 181
+ },
+ {
+  "i": 282,
+  "j": 2,
+  "seg": "Music",
+  "real": "Buddy Holly, Ritchie Valens, and JP 'The Big Bopper' Richardson all died in a plane crash on February 3, 1959 — an event now known as 'The Day the Music Died,' which inspired Don McLean's most famous song.",
+  "old": "In 1959 a rock star died in a plane crash and his guitar continued to play by itself — the instrument was auctioned for millions and still reportedly makes music when nobody is watching.",
+  "gap": 19,
+  "rl": 205,
+  "fl": 186
+ }
+]

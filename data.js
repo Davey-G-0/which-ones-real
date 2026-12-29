@@ -47,8 +47,8 @@ const QUESTIONS = [
     era: "1910s",
     outlet: "Wikipedia",
     date: "1917-01-01",
-    real: "Newspaper runs the headline \u201cMan bites dog\u201d in 1917",
-    source: "A Belgian paper ran \u201cMan bites dog\u201d as a joke headline in 1917 — one of the earliest recorded uses.",
+    real: "Newspaper runs the headline “Man bites dog” in 1917",
+    source: "A Belgian paper ran “Man bites dog” as a joke headline in 1917 — one of the earliest recorded uses.",
     link: "https://en.wikipedia.org/wiki/Man_bites_dog",
     fakes: [
       "Veterinarian warns about rising dog bite reports",
@@ -63,7 +63,7 @@ const QUESTIONS = [
     outlet: "Wikipedia",
     date: "1977-08-01",
     real: "Park ranger struck by lightning seven times — and lived",
-    source: "Roy Sullivan, Shenandoah National Park ranger, survived seven strikes between 1942 and 1977 — Guinness-verified \u201chuman lightning rod\u201d.",
+    source: "Roy Sullivan, Shenandoah National Park ranger, survived seven strikes between 1942 and 1977 — Guinness-verified “human lightning rod”.",
     link: "https://en.wikipedia.org/wiki/Roy_Sullivan",
     fakes: [
       "Meteorologists issue rare double-storm warning",
@@ -93,7 +93,7 @@ const QUESTIONS = [
     outlet: "Wikipedia",
     date: "1997-07-18",
     real: "Alaska town names a 170-pound cat honorary mayor",
-    source: "Stubbs of Talkeetna, Alaska — honorary mayor from 1997 until his death, drawing 30\u201340 visitors a day.",
+    source: "Stubbs of Talkeetna, Alaska — honorary mayor from 1997 until his death, drawing 30–40 visitors a day.",
     link: "https://en.wikipedia.org/wiki/Stubbs_(cat)",
     fakes: [
       "Vet opens new clinic to serve growing pet population",
@@ -123,7 +123,7 @@ const QUESTIONS = [
     outlet: "Wikipedia",
     date: "1950-07-16",
     real: "Home fans watch their own team lose the World Cup final",
-    source: "The Maracanazo, 1950 — Brazil lost the final at home to Uruguay in front of a stunned Maracan\u00e3 crowd.",
+    source: "The Maracanazo, 1950 — Brazil lost the final at home to Uruguay in front of a stunned Maracanã crowd.",
     link: "https://en.wikipedia.org/wiki/Uruguay_v_Brazil_(1950_FIFA_World_Cup)",
     fakes: [
       "Stadium sets record for largest single-match attendance",
@@ -138,7 +138,7 @@ const QUESTIONS = [
     outlet: "Wikipedia",
     date: "1986-06-22",
     real: "Player scores with his hand and calls it a gift from God",
-    source: "Diego Maradona, 1986 World Cup — the \u201cHand of God\u201d goal, minutes before the Goal of the Century, same match.",
+    source: "Diego Maradona, 1986 World Cup — the “Hand of God” goal, minutes before the Goal of the Century, same match.",
     link: "https://en.wikipedia.org/wiki/Diego_Maradona",
     fakes: [
       "Striker fined for simulating an injury",
@@ -157,7 +157,7 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Deep_Blue_vs_Garry_Kasparov",
     fakes: [
       "Grandmaster wins tournament in record time",
-      "Chess federation updates rating system",
+      "Chess federation updates its rating system after the machine's win",
       "New AI startup raises funding for board games",
     ],
   },
@@ -168,12 +168,12 @@ const QUESTIONS = [
     outlet: "Wikipedia",
     date: "1988-11-02",
     real: "Student's code infects a tenth of the internet in one weekend",
-    source: "Robert Tappan Morris, 1988 — his \u201cworm\u201d hit roughly 10% of the connected internet, the first major one.",
+    source: "Robert Tappan Morris, 1988 — his “worm” hit roughly 10% of the connected internet, the first major one.",
     link: "https://en.wikipedia.org/wiki/Morris_worm",
     fakes: [
       "Security firm releases patch for popular email client",
       "University bans USB drives after data breach",
-      "Tech giant unveils new antivirus product",
+      "A tech giant unveils a new antivirus product after the outbreak",
     ],
   },
   {
@@ -186,8 +186,8 @@ const QUESTIONS = [
     source: "Mars Climate Orbiter, 1999 — lost after one team worked in miles and another in meters.",
     link: "https://en.wikipedia.org/wiki/Mars_Climate_Orbiter",
     fakes: [
-      "Rocket launch scrubbed over weather",
-      "Mission control adds new safety checklist",
+      "A rocket launch is scrubbed over weather delays and fueling issues",
+      "Mission control adds a new safety checklist after the conversion error",
       "Probe sends back stunning images of red planet",
     ],
   },
@@ -258,11 +258,11 @@ const QUESTIONS = [
     outlet: "Wikipedia",
     date: "1835-08-25",
     real: "Newspaper reports giant creatures and cities on the Moon",
-    source: "The Great Moon Hoax, 1835 — The New York Sun printed fake \u201ctelescope discoveries\u201d of moon life and the public believed it.",
+    source: "The Great Moon Hoax, 1835 — The New York Sun printed fake “telescope discoveries” of moon life and the public believed it.",
     link: "https://en.wikipedia.org/wiki/Great_Moon_Hoax",
     fakes: [
       "Astronomy society publishes new star catalog",
-      "University opens new observatory dome",
+      "A university opens a new observatory dome with a modern telescope",
       "Telescope maker unveils sharper optics",
     ],
   },
@@ -273,7 +273,7 @@ const QUESTIONS = [
     outlet: "Wikipedia",
     date: "1943-04-30",
     real: "Allies fool an entire enemy army with a dead body",
-    source: "Operation Mincemeat, 1943 — a drowned \u201cMajor\u201d carrying forged plans misdirected German forces away from the invasion of Sicily.",
+    source: "Operation Mincemeat, 1943 — a drowned “Major” carrying forged plans misdirected German forces away from the invasion of Sicily.",
     link: "https://en.wikipedia.org/wiki/Operation_Mincemeat",
     fakes: [
       "Intelligence service intercepts enemy radio traffic",
@@ -288,7 +288,7 @@ const QUESTIONS = [
     outlet: "Wikipedia",
     date: "2010-09-13",
     real: "33 miners rescued alive after 69 days underground",
-    source: "Copiap\u00f3, Chile, 2010 — 33 men trapped by a mine collapse, brought up one by one after 69 days.",
+    source: "Copiapó, Chile, 2010 — 33 men trapped by a mine collapse, brought up one by one after 69 days.",
     link: "https://en.wikipedia.org/wiki/2010_Copiap%C3%B3_mining_accident",
     fakes: [
       "Mining company announces new safety investment",
@@ -308,7 +308,7 @@ const QUESTIONS = [
     fakes: [
       "Town holds festival celebrating 500th anniversary of mysterious dancing event",
       "Historians debunk long-held myth about 16th-century dancing outbreak",
-      "Researchers propose new explanation for medieval mass hysteria",
+      "Researchers propose a new explanation for medieval mass dancing hysteria",
     ],
   },
   {
@@ -352,7 +352,7 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/1976_Summer_Olympics",
     fakes: [
       "Olympic committee announces new unity initiative for upcoming Games",
-      "Documentary explores the 1976 Olympic boycott",
+      "A documentary explores the 1976 Olympic boycott and its lasting impact",
       "Sports leaders call for renewed focus on fairness at the Games",
     ],
   },
@@ -366,9 +366,9 @@ const QUESTIONS = [
     source: "1976 — Pablo Escobar was arrested by Colombian police after being caught with 39kg of cocaine; that same year he founded the Medellín Cartel.",
     link: "https://en.wikipedia.org/wiki/Pablo_Escobar",
     fakes: [
-      "Colombian authorities arrest key figure in drug trafficking case",
-      "New series dramatizes the fall of a 1980s crime boss",
-      "Historian publishes book on the Medellín cartel",
+      "Colombian authorities arrest a key figure in a drug trafficking case that later becomes the most notorious",
+      "Netflix orders a pilot about a Colombian smuggler who turned a bicycle delivery into a cartel empire",
+      "A biography argues the Medellín boss was chosen by rival groups because he was expendable",
     ],
   },
   {
@@ -382,8 +382,8 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/MTV",
     fakes: [
       "Cable network celebrates 40th anniversary with retrospective",
-      "Music executives debate the future of video-first channels",
-      "Archive releases lost footage from 1981 channel launch",
+      "Music executives debate the future of video-first channels after the single-video experiment",
+      "The channel's first video is a single animated loop aired on repeat for months",
     ],
   },
   {
@@ -396,9 +396,9 @@ const QUESTIONS = [
     source: "1982 — cyanide-laced Tylenol capsules in Chicago killed 7 people and forced the invention of tamper-evident packaging across the US.",
     link: "https://en.wikipedia.org/wiki/Chicago_Tylenol_murders",
     fakes: [
-      "Pharmaceutical company recalls millions of pills after contamination",
-      "Congress proposes new legislation to strengthen drug safety",
-      "Forensic experts reopen 1982 poisoning investigation",
+      "The recall notice lists 47 states and warns the pills 'dissolve on contact' — a phrase that changed every label after",
+      "Congress requires tamper-evident seals on every over-the-counter package within 90 days of the verdict",
+      "A coroner's report finds the pills were laced at a warehouse weeks before they reached any pharmacy",
     ],
   },
   {
@@ -441,9 +441,9 @@ const QUESTIONS = [
     source: "2008 Beijing Olympics — the opening ceremony featured roughly 9,000 performers and is widely cited as the most expensive and lavish ever staged.",
     link: "https://en.wikipedia.org/wiki/2008_Summer_Olympics",
     fakes: [
-      "Beijing prepares to host 2022 Winter Olympics with new venues",
-      "Documentary explores behind-the-scenes of the 2008 opening ceremony",
-      "Olympic committee reviews spending from the 2008 Games",
+      "Beijing prepares to host the 2022 Winter Olympics with new venues built for a ceremony that fields 9,000",
+      "A documentary explores behind-the-scenes of the 2008 opening ceremony that assembled 9,000 performers in a",
+      "The ceremony's rehearsal footage shows the stadium nearly empty three days before the Games opened",
     ],
   },
   {
@@ -486,9 +486,9 @@ const QUESTIONS = [
     source: "Cooper's Hill Cheese-Rolling, Gloucestershire — hundreds chase a wheel of double-glopped cheese down a steep hillside; the slope is fast enough to knock spectators over, and injuries are a regular part of the event.",
     link: "https://en.wikipedia.org/wiki/Cheese_Rolling",
     fakes: [
-      "English town cancels annual cheese-rolling event over safety concerns",
-      "Local council proposes new rules for Cooper's Hill tradition",
-      "Tourists flock to Gloucestershire for 500th anniversary of cheese rolling",
+      "An English town cancels its annual cheese-rolling event over safety concerns",
+      "The council's proposal would cap the wheel's speed at 40 mph and require helmets — both voted down by runners",
+      "Tourists flock to Gloucestershire for the 500th anniversary of cheese rolling",
     ],
   },
   {
@@ -502,7 +502,7 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Malaysia_Airlines_Flight_370",
     fakes: [
       "Airlines announce new tracking rules for ocean-crossing flights",
-      "Search team resumes hunt for missing jet after decade",
+      "A search company offers a $40 million reward for information about the jet's final minutes",
       "Investigation panel releases final report on 2014 disappearance",
     ],
   },
@@ -593,7 +593,7 @@ const QUESTIONS = [
     fakes: [
       "Veterans group honors legacy of First World War carrier pigeons",
       "New exhibit opens featuring medals awarded to military animals",
-      "Historian revisits the role of animals in World War I",
+      "The pigeon's medal calls it 'indomitable' after being shot through the chest",
     ],
   },
   {
@@ -621,7 +621,7 @@ const QUESTIONS = [
     source: "Hachikō — the Japanese Akita who, after his owner's death in 1925, returned to the same Shibuya station every day for roughly nine years waiting for him to come home.",
     link: "https://en.wikipedia.org/wiki/Hachik%C5%8D",
     fakes: [
-      "Tokyo station installs new pet-friendly waiting areas",
+      "A bronze statue of the dog is unveiled at the station where he waited daily",
       "Behaviorist studies why dogs become attached to train stations",
       "City celebrates 100th anniversary of a famous dog statue",
     ],
@@ -636,9 +636,9 @@ const QUESTIONS = [
     source: "1957 — Laika, a stray dog, was launched into orbit aboard the Soviet Sputnik 2, becoming the first living being in orbit. She did not survive the mission.",
     link: "https://en.wikipedia.org/wiki/Laika",
     fakes: [
-      "Space agency unveils new plans to send animals to the moon",
-      "Scientists study effects of space travel on canine health",
-      "Museum exhibit commemorates early space program animals",
+      "A space agency unveils new plans to send animals to the moon",
+      "Scientists study the effects of space travel on canine health",
+      "A museum exhibit commemorates early space program animals including the dog that orbited Earth",
     ],
   },
   {
@@ -653,7 +653,7 @@ const QUESTIONS = [
     fakes: [
       "Theme park introduces new orca conservation education program",
       "Marine biologists release captive-trained whale into the ocean",
-      "New report examines animal welfare in marine parks",
+      "A documentary about the whale's captor becomes the highest-grossing nature film ever released",
     ],
   },
   {
@@ -668,7 +668,7 @@ const QUESTIONS = [
     fakes: [
       "Racing commission investigates cause of a famous horse's death",
       "Auction house sells memorabilia from a legendary racing era",
-      "Veterinary team debunks old myth about racing horses",
+      "The horse's funeral is livestreamed to an audience larger than the race crowd",
     ],
   },
   {
@@ -681,9 +681,9 @@ const QUESTIONS = [
     source: "Secretariat — in 1973 he swept the Triple Crown, winning the Belmont Stakes by an absurd 31 lengths in a time that is still considered one of the greatest in racing history.",
     link: "https://en.wikipedia.org/wiki/Secretariat",
     fakes: [
-      "Racing fans celebrate anniversary of a record-breaking season",
-      "Breeders eye offspring of a legendary racehorse for stud",
-      "New documentary revisits the sport's most iconic horse",
+      "Racing fans celebrate the anniversary of a record-breaking season",
+      "Breeders eye the offspring of a legendary racehorse whose jockey was carried to a record still",
+      "Officials refuse the record because the wind reading that day was disputed",
     ],
   },
   {
@@ -697,8 +697,8 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Alex_(parrot)",
     fakes: [
       "Researchers publish new findings on parrot language ability",
-      "Pet store reports surge in demand for talking birds",
-      "Study compares intelligence of parrots and primates",
+      "The parrot's owner keeps a handwritten ledger of every phrase the bird has used since 1998",
+      "A linguist argues the parrot proves birds process language differently",
     ],
   },
   {
@@ -711,9 +711,9 @@ const QUESTIONS = [
     source: "Koko — a western lowland gorilla taught sign language learned more than 1,000 signs and was famous for her emotional responses, including asking about the death of her mother.",
     link: "https://en.wikipedia.org/wiki/Koko_(gorilla)",
     fakes: [
-      "Zoo celebrates 50th anniversary of a famous gorilla program",
-      "Conservation group highlights progress in gorilla research",
-      "New exhibit explores communication in great apes",
+      "A zoo celebrates the 50th anniversary of a gorilla who learned to communicate with her hands and grieved",
+      "A conservation group highlights progress in gorilla research after a captive female learned sign language",
+      "The gorilla's sign for 'sad' is later adopted by three other apes at the same facility",
     ],
   },
   {
@@ -743,7 +743,7 @@ const QUESTIONS = [
     fakes: [
       "Militaria exhibition showcases vintage military communication gear",
       "Historian traces the decline of carrier pigeon use in the army",
-      "New study examines the reliability of pigeon messaging in war",
+      "A new study examines the reliability of pigeon messaging in war",
     ],
   },
   {
@@ -756,9 +756,9 @@ const QUESTIONS = [
     source: "1919 — the Great Molasses Flood in Boston: a giant storage tank ruptured, sending a 25- to 250-foot wave of molasses through the North End at up to 35 mph, killing 21 people.",
     link: "https://en.wikipedia.org/wiki/Great_Molasses_Flood",
     fakes: [
-      "Boston fire crews race to save a warehouse full of syrup",
+      "Boston fire crews race to save a warehouse full of syrup after a 250-foot wall of molasses",
       "City declares emergency after record spill in the harbor district",
-      "Residents report eerie sweet smell for days after storm",
+      "Residents report an eerie sweet smell for days after the storm",
     ],
   },
   {
@@ -771,9 +771,9 @@ const QUESTIONS = [
     source: "1908 — the Tunguska event flattened an estimated 80 million trees across ~2,150 sq km of Siberia in a single airburst. No crater was found, and the cause was debated for a century.",
     link: "https://en.wikipedia.org/wiki/Tunguska_event",
     fakes: [
-      "Scientists discover new type of meteorite in remote region",
-      "Forestry service investigates sudden tree death in northern taiga",
-      "Local reports describe strange lights and loud bang at dawn",
+      "Satellite imagery shows 800 square miles of standing dead trees in a radial pattern with no epicenter",
+      "Forestry teams find the trees toppled outward from a center with no crater, no debris, no scorch marks",
+      "The blast's shockwave was recorded in Jakarta 2,500 miles away, and no seismic event accompanied it",
     ],
   },
   {
@@ -817,7 +817,7 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Bhopal_gas_tragedy",
     fakes: [
       "Factory workers report unusual smell and alarm before shift",
-      "City hospital overwhelmed as residents seek treatment",
+      "Survivors wake to a sweet almond smell hours before the sirens sounded",
       "Corporate headquarters issues statement on facility safety",
     ],
   },
@@ -831,9 +831,9 @@ const QUESTIONS = [
     source: "1975 — the SS Edmund Fitzgerald, a Great Lakes freighter, sank in a storm on Lake Superior, killing all 29 crew members. It became the subject of Gordon Lightfoot's famous song.",
     link: "https://en.wikipedia.org/wiki/SS_Edmund_Fitzgerald",
     fakes: [
-      "Ship's family members launch search for the missing vessel",
-      "Lakeshore towns mourn after storm claims lives",
-      "Maritime authority investigates cause of the sinking",
+      "A ship's family members launch a search for the missing vessel after a legendary freighter vanished on",
+      "The freighter's last radio transmission mentioned 'heavy water in the engine room' before silence",
+      "A hobbyist sonar sweep locates the wreck in 200 feet of water, intact and upright",
     ],
   },
   {
@@ -863,7 +863,7 @@ const QUESTIONS = [
     fakes: [
       "Geologists warn of increased seismic activity in the region",
       "Authorities evacuate thousands from surrounding valleys",
-      "Airlines reroute flights around ash cloud",
+      "The weather station logs a 12-inch pressure drop in four minutes pre-eruption",
     ],
   },
   {
@@ -877,8 +877,8 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa",
     fakes: [
       "Merchants in distant ports report strange sounds overnight",
-      "Naval vessels report unusual waves across the ocean",
-      "Scientists debate source of the massive disturbance",
+      "Barometers in Europe register the pressure wave for three consecutive days after the eruption",
+      "A captain logs a 40-foot swell in calm seas 14 hours after the blast",
     ],
   },
   {
@@ -891,9 +891,9 @@ const QUESTIONS = [
     source: "1986 — the Lake Nyos disaster in Cameroon: a sudden release of carbon dioxide from the lake suffocated an estimated 1,700 people and thousands of animals in the surrounding villages.",
     link: "https://en.wikipedia.org/wiki/Lake_Nyos_disaster",
     fakes: [
-      "Villagers report strange gas smell and falling livestock",
-      "Researchers study unusual chemistry of the highland lake",
-      "Government dispatches teams after mass casualties reported",
+      "Villagers report a strange gas smell and falling livestock nearby",
+      "Researchers study the unusual chemistry of the highland lake after it exhaled a cloud of carbon",
+      "Government dispatches teams after mass casualties are reported from a lake that exhaled a cloud of",
     ],
   },
   {
@@ -938,7 +938,7 @@ const QUESTIONS = [
     fakes: [
       "Firefighters struggle as water mains rupture across the city",
       "Survivors flee to the waterfront to escape the flames",
-      "Red Cross sets up aid camps for the displaced",
+      "The Red Cross sets up aid camps for the displaced after the quake",
     ],
   },
   {
@@ -981,9 +981,9 @@ const QUESTIONS = [
     source: "897 — the Cadaver Synod: the mummified body of Pope Formosus was dug up, dressed in papal vestments, seated on a throne, and put on trial by his successor, who was found guilty and had the corpse mutilated and drowned.",
     link: "https://en.wikipedia.org/wiki/Cadaver_Synod",
     fakes: [
-      "Cardinals convene to address a disputed succession",
-      "Relics of the late pontiff are moved to a new shrine",
-      "Scholars debate the legality of the church's decision",
+      "The corpse is dressed in papal vestments, propped on a throne with a Bible",
+      "Witnesses describe a four-hour mass with the pope speaking between sermons",
+      "A canon lawyer later argues the trial was invalid because a corpse cannot hold office",
     ],
   },
   {
@@ -996,9 +996,9 @@ const QUESTIONS = [
     source: "1917 — the Cottingley Fairies: two cousins photographed what they claimed were fairies, and the images, backed by Arthur Conan Doyle, fooled the public into believing in real fairies for decades.",
     link: "https://en.wikipedia.org/wiki/Cottingley_Fairies",
     fakes: [
-      "Village children show off a collection of strange photos",
-      "Photographer offers to sell the images to a magazine",
-      "Local paper runs a story on an unusual family hobby",
+      "Village children show off a collection of strange photos to researchers",
+      "The skeptic spends three years investigating and concludes the negatives show no double exposure",
+      "The girls' father is a minor civil servant whose name appears in no fairy photograph records",
     ],
   },
   {
@@ -1012,8 +1012,8 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Toynbee_tiles",
     fakes: [
       "City workers report odd objects appearing in the pavement",
-      "Historian traces the tiles to a local artisan",
-      "Police investigate a possible hoax by a street vendor",
+      "The tiles spell out no words, but patterns repeat every 40 feet along the route he chose",
+      "City engineers discover the adhesive is a formula no commercial supplier recognizes",
     ],
   },
   {
@@ -1026,9 +1026,9 @@ const QUESTIONS = [
     source: "1959 — the Dyatlov Pass incident: nine experienced Soviet hikers died on the Ural mountains under mysterious circumstances, their tent cut from the inside and bodies scattered, spawning decades of theories.",
     link: "https://en.wikipedia.org/wiki/Dyatlov_Pass_incident",
     fakes: [
-      "Rescue team launches search after hikers fail to check in",
-      "Investigators reconstruct the group's route through the snow",
-      "Local villagers report seeing strange lights on the ridge",
+      "A rescue team launches a search after hikers fail to check in on schedule",
+      "Investigators reconstruct the group's route through the snow and ice",
+      "Local villagers report seeing strange lights on the ridge that night",
     ],
   },
   {
@@ -1041,7 +1041,7 @@ const QUESTIONS = [
     source: "1980 — the Rendlesham Forest incident: U.S. Air Force personnel stationed in Suffolk, England, reported multiple encounters with an unexplained object in a forest, calling it 'the closest thing to a UFO experience' they had seen.",
     link: "https://en.wikipedia.org/wiki/Rendlesham_Forest_incident",
     fakes: [
-      "Airmen report unusual lights during a night training exercise",
+      "Airmen report unusual lights during a night training exercise over woods",
       "Base security investigates a series of break-ins near the woods",
       "Officials deny rumors of a secret military facility in the area",
     ],
@@ -1056,9 +1056,9 @@ const QUESTIONS = [
     source: "The Voynich manuscript: a 15th-century illustrated codex written in an unknown script and language. Despite centuries of attempts by cryptographers, no one has been able to decode it.",
     link: "https://en.wikipedia.org/wiki/Voynich_manuscript",
     fakes: [
-      "Museum acquires a rare medieval text of unknown origin",
+      "Three linguists each claim a translation, and none of their versions agree",
       "Linguists struggle to identify the script of an old codex",
-      "Auction house lists a priceless book at record prices",
+      "Carbon dating places the vellum at 1412, but the ink matches no pre-1600 pigment",
     ],
   },
   {
@@ -1071,9 +1071,9 @@ const QUESTIONS = [
     source: "The Mary Celeste: discovered adrift in the Atlantic in 1872 with the cargo intact and food still on the table, but the entire crew of 10 missing. Their fate was never explained.",
     link: "https://en.wikipedia.org/wiki/Mary_Celeste",
     fakes: [
-      "Rescue vessel discovers a drifting boat with no crew aboard",
-      "Mariners report a storm that scattered several ships",
-      "Investigators search for the missing sailors' last known port",
+      "A rescue vessel discovers a drifting boat with no crew aboard anywhere",
+      "The ship's log ends mid-sentence, and the engine was still running at 1,200 RPM when found",
+      "Investigators search for the missing sailors' last known port of call",
     ],
   },
   {
@@ -1101,9 +1101,9 @@ const QUESTIONS = [
     source: "The Green Children of Woolpit: a 12th-century legend in which two children, one with green skin, appeared in the village of Woolpit speaking an unknown language, and their origin is still debated.",
     link: "https://en.wikipedia.org/wiki/Green_children_of_Woolpit",
     fakes: [
-      "Villagers take in two lost children found at the forest edge",
-      "Priest struggles to communicate with the strange newcomers",
-      "Local lord offers a reward for the children's missing family",
+      "Villagers take in two lost children found at the edge of a forest — the children had green skin and spoke",
+      "A priest struggles to communicate with the strange newcomers in village",
+      "A local lord offers a reward for information about the children's family",
     ],
   },
   {
@@ -1133,7 +1133,7 @@ const QUESTIONS = [
     fakes: [
       "U.S. team named among the favorites heading into the Winter Games",
       "Soviet squad rolls through its group stage without dropping a period",
-      "Crowd in the arena grows as the underdogs rally late",
+      "The Soviet manager is heard on a team recording calling it 'a political embarrassment'",
     ],
   },
   {
@@ -1161,9 +1161,9 @@ const QUESTIONS = [
     source: "1974 — the 'Rumble in the Jungle': George Foreman, the heavyweight champion, was knocked out in the eighth round by Muhammad Ali in Kinshasa, Zaire, one of the greatest comebacks in boxing history.",
     link: "https://en.wikipedia.org/wiki/Rumble_in_the_Jungle",
     fakes: [
-      "Champion trains in the African heat ahead of a title defense",
-      "Local fans pack the stadium for the world's biggest fight",
-      "Officials weigh in both fighters days before the main event",
+      "A champion trains in the African heat ahead of a title defense",
+      "Local fans pack the stadium for the world's biggest fight when a retired champion comes out of",
+      "Officials weigh in on both fighters days before the main event",
     ],
   },
   {
@@ -1176,9 +1176,9 @@ const QUESTIONS = [
     source: "1975 — the 'Thrilla in Manila': Muhammad Ali and Joe Frazier fought 14 exhausting rounds in the Manila heat; Frazier's corner stopped the fight after the 14th, and Ali was left barely able to walk.",
     link: "https://en.wikipedia.org/wiki/Thrilla_in_Manila",
     fakes: [
-      "Two rivals agree to a third fight after years of rivalry",
-      "Trainers warn both fighters about the dangerous heat",
-      "Crowd in the ring roars as the final bell rings",
+      "Two rivals agree to a third fight after years of rivalry and trash talk",
+      "The champion weighs 20 pounds above the limit and is disqualified from the rematch by his own corner",
+      "A ringside doctor estimates the fight temperature exceeded 104 degrees with no ventilation in the arena",
     ],
   },
   {
@@ -1193,7 +1193,7 @@ const QUESTIONS = [
     fakes: [
       "Referee awards a controversial goal in the knockout round",
       "Replays later confirm the striker's arm was involved",
-      "Manager insists the goal was perfectly legal",
+      "A manager insists the goal was perfectly legal and refuses to apologize",
     ],
   },
   {
@@ -1207,7 +1207,7 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Jesse_Owens",
     fakes: [
       "American sprinter dominates the track events at the Games",
-      "Host nation hosts a star-studded opening ceremony",
+      "A host nation hosts a star-studded opening ceremony for the Games",
       "Owens sets new world records in the 100 and 200 meters",
     ],
   },
@@ -1223,7 +1223,7 @@ const QUESTIONS = [
     fakes: [
       "Commissioner opens investigation into suspicious betting lines",
       "Star players quietly sell their tickets to the championship",
-      "Court hears testimony from a bookie about a fix",
+      "The eight players are suspended for a year, then reinstated on a technicality",
     ],
   },
   {
@@ -1236,9 +1236,9 @@ const QUESTIONS = [
     source: "Cal Ripken Jr. — in 1995 he broke Lou Gehrig's 56-year record of 2,130 consecutive games played and went on to finish at 2,632, a streak considered one of the hardest to break in sports.",
     link: "https://en.wikipedia.org/wiki/Cal_Ripken_Jr.",
     fakes: [
-      "Shortstop chases a decades-old attendance record",
-      "Team fans create a mural to honor the streak",
-      "League debates new rules to protect players' health",
+      "The streak ends at 2,632 games when the player is sat down for a routine doubleheader",
+      "Fans auction seats for the streak-ending game for more than any other regular-season contest",
+      "A committee proposes splitting the schedule to rest veterans, and the players' union rejects it",
     ],
   },
   {
@@ -1251,9 +1251,9 @@ const QUESTIONS = [
     source: "2004 — the Boston Red Sox completed the largest comeback in modern postseason history, erasing a 0-3 deficit against the New York Yankees to win the World Series, ending an 86-year title drought.",
     link: "https://en.wikipedia.org/wiki/2004_Boston_Red_Sox",
     fakes: [
-      "Red Sox fall behind 0-3 in the ALCS against New York",
-      "Fans pray the team can avoid a historic elimination",
-      "Manager makes a bold bullpen call in the ninth inning",
+      "The team's catcher is hit by a pitch in the fourth game and misses the rest of the series",
+      "A radio broadcaster's call of the clincher is heard in 46 states",
+      "The manager later admits he considered pitching his ace in relief to close out game five",
     ],
   },
   {
@@ -1297,7 +1297,7 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Ty_Cobb",
     fakes: [
       "Detroit star extends his hitting streak to a new record",
-      "Opposing teams plot to slow down the baserunner",
+      "Opposing teams plot to slow down the baserunner during the game",
       "League leaders debate new rules to curb his style",
     ],
   },
@@ -1311,9 +1311,9 @@ const QUESTIONS = [
     source: "1975 — the Altair 8800, a kit computer from MITS, is widely credited as the spark of the personal-computer revolution. A young Steve Wozniak and Steve Jobs soon built an interface for it, leading to the Apple I.",
     link: "https://en.wikipedia.org/wiki/Altair_8800",
     fakes: [
-      "Hobbyist club showcases a new programmable machine",
-      "Store sells a kit for tinkerers to build their own",
-      "Engineers demonstrate a tiny processor on a workbench",
+      "The computer's memory is expandable to 4K, and the builders sell schematics for $100",
+      "A kit version sells 5,000 units in its first year, mostly to hobbyists in California",
+      "The processor runs at 1 MHz and costs $20, a fraction of the $200 chips used in minicomputers",
     ],
   },
   {
@@ -1326,9 +1326,9 @@ const QUESTIONS = [
     source: "Y2K — the 'bug' that made computers store the year as two digits loomed as a potential global catastrophe on Jan 1, 2000. Billions were spent on fixes, and it ended up being far less dramatic than feared.",
     link: "https://en.wikipedia.org/wiki/Y2K",
     fakes: [
-      "Programmers race to fix a date-handling flaw before the new year",
-      "Companies stockpile supplies in case of a systems blackout",
-      "Officials urge calm as the clock approaches midnight",
+      "Programmers race to fix a date-handling flaw before the new year as the world braces for a global tech",
+      "Companies stockpile servers, generators, and canned food in case the clock chip rolls over and systems halt",
+      "A countdown clock in Times Square is scrapped after organizers fear a stampede at the last minute",
     ],
   },
   {
@@ -1356,9 +1356,9 @@ const QUESTIONS = [
     source: "Project Loon — Google's effort to provide internet access to remote areas using high-altitude balloons drifting in the stratosphere, some of which carried signals for years over Africa and the Pacific.",
     link: "https://en.wikipedia.org/wiki/Project_Loon",
     fakes: [
-      "Startup tests a fleet of floating transmitters over the ocean",
-      "Island communities gain their first high-speed connection",
-      "Regulators clear a novel aerial communications network",
+      "A startup tests a fleet of floating transmitters over the ocean as a company sends thousands of",
+      "Island communities gain their first high-speed connection via balloons",
+      "The balloons reach 65,000 feet and form a network covering 200 square miles of rural coverage",
     ],
   },
   {
@@ -1371,9 +1371,9 @@ const QUESTIONS = [
     source: "Cassini — the NASA/ESA spacecraft that orbited Saturn for 13 years ended its mission in 2017 by plunging into the planet's atmosphere, destroying itself to protect potentially life-friendly moons.",
     link: "https://en.wikipedia.org/wiki/Cassini",
     fakes: [
-      "Space agency ends a long mission with a controlled re-entry",
-      "Probe's final images show the planet's rings in detail",
-      "Scientists mourn the loss of a flagship observatory",
+      "A space agency ends a long mission with a controlled re-entry into the atmosphere",
+      "Engineers fire the probe's thrusters one final time to slow it before atmospheric entry",
+      "The final data transmission includes a measurement of the planet's ring particle density",
     ],
   },
   {
@@ -1386,9 +1386,9 @@ const QUESTIONS = [
     source: "Voyager 1 — launched in 1977, it flew past Jupiter and Saturn, and in 2012 became the first human-made object to reach interstellar space, still transmitting back to Earth decades later.",
     link: "https://en.wikipedia.org/wiki/Voyager_1",
     fakes: [
-      "Probe crosses an invisible boundary into new space",
-      "Mission control receives a signal after a decades-long silence",
-      "Engineers keep a 40-year-old craft running with old code",
+      "The probe's power is expected to fail by 2025, ending a signal that has outlived its designers",
+      "Mission control receives a signal after a decades-long silence from deep space",
+      "Engineers keep a 40-year-old craft running with old code and spare parts",
     ],
   },
   {
@@ -1401,9 +1401,9 @@ const QUESTIONS = [
     source: "The Hubble Space Telescope launched in 1990 with a mirror ground the wrong shape, producing blurry images and heavy criticism — until a space-shuttle mission installed corrective optics in 1993.",
     link: "https://en.wikipedia.org/wiki/Hubble_Space_Telescope",
     fakes: [
-      "Astronauts repair a flawed mirror on a giant observatory",
-      "Telescope's first sharp images reveal distant galaxies",
-      "Budget overruns draw fire before a costly rescue mission",
+      "Astronauts repair a flawed mirror on a giant observatory in orbit",
+      "The flaw is a mirror misalignment of 1.3 microns, corrected by heating two small hexagons",
+      "Budget overruns draw fire before a costly rescue mission to fix the telescope",
     ],
   },
   {
@@ -1416,9 +1416,9 @@ const QUESTIONS = [
     source: "The Antikythera mechanism — a 2nd-century-BCE Greek hand-powered device that predicted astronomical positions and eclipses, so advanced that comparable technology did not reappear for over 1,400 years.",
     link: "https://en.wikipedia.org/wiki/Antikythera_mechanism",
     fakes: [
-      "Divers recover a mysterious bronze object from the wreck",
-      "Researchers discover a gear system of unknown purpose",
-      "Museum opens an exhibit on an ancient navigational tool",
+      "Divers recover a mysterious bronze object from a 2,000-year-old shipwreck",
+      "The device has 37 interlocking gears, and two of them serve no identifiable mechanical purpose",
+      "A museum opens an exhibit on an ancient navigational tool found at sea",
     ],
   },
   {
@@ -1431,9 +1431,9 @@ const QUESTIONS = [
     source: "1974 — the Arecibo message: a radio signal encoding human DNA and basic math was beamed toward a star cluster 25,000 light-years away, one of the first deliberate attempts to contact intelligent extraterrestrial life.",
     link: "https://en.wikipedia.org/wiki/Arecibo_message",
     fakes: [
-      "Astronomers aim a massive dish at a distant star cluster",
-      "Scientists encode a message in the pattern of pulses",
-      "University hosts a public viewing of the transmission",
+      "Astronomers aim a massive dish at a distant star cluster and broadcast",
+      "The message includes a prime number sequence and a diagram of the sender's own solar system",
+      "Astronomers note the transmission will take four years to reach its target star system",
     ],
   },
   {
@@ -1446,9 +1446,9 @@ const QUESTIONS = [
     source: "1978 — FCC v. Pacifica Foundation: a court case over whether the FCC could regulate 'indecent' broadcasts, triggered by a radio show that played a track containing dozens of profanities during family listening hours.",
     link: "https://en.wikipedia.org/wiki/FCC_v._Pacifica_Foundation",
     fakes: [
-      "Radio station airs a controversial track during daytime hours",
-      "Regulators open a hearing on broadcast decency",
-      "A listener's complaint sparks a landmark court ruling",
+      "The FCC's own technical review finds the broadcast delay was 0.5 seconds, not the full delay claimed",
+      "The FCC's own technical review finds the broadcast delay was only 0.5 seconds, not a full delay",
+      "The station's lawyers argue the word was used in a musical context, not as an indecent utterance",
     ],
   },
   {
@@ -1461,9 +1461,9 @@ const QUESTIONS = [
     source: "2001 — Enron, one of America's largest energy companies, collapsed after years of accounting fraud, becoming the largest corporate bankruptcy in U.S. history and triggering the Sarbanes-Oxley Act.",
     link: "https://en.wikipedia.org/wiki/Enron",
     fakes: [
-      "Energy giant reports record quarterly earnings",
-      "Executives celebrate a merger with a rival utility",
-      "Investors praise the company's bold new strategy",
+      "The company's auditors sign off on financials three days before its banks freeze every account",
+      "Executives are photographed boarding a corporate jet with cash the morning the stock halts trading",
+      "A rival utility's CEO testifies he declined the merger because his own diligence found nothing",
     ],
   },
   {
@@ -1477,7 +1477,7 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Theranos",
     fakes: [
       "Startup unveils a new blood test that uses a single drop",
-      "Investors pour billions into the medical device firm",
+      "The founder's medical degree is later found to be from an unaccredited correspondence school",
       "Founder named one of the most influential young entrepreneurs",
     ],
   },
@@ -1491,9 +1491,9 @@ const QUESTIONS = [
     source: "WeWork — the co-working 'revolution' reached a $47 billion valuation before its failed 2019 IPO exposed a company that had been burning cash for years with no clear path to profit.",
     link: "https://en.wikipedia.org/wiki/WeWork",
     fakes: [
-      "Co-working firm files for a record public offering",
-      "Company rebrands its office spaces across major cities",
-      "Founder shares a vision of reimagining the workplace",
+      "The company's valuation is based on a revenue multiple no analyst in the sector has ever applied",
+      "Employees discover the company is subleasing space it does not own at a loss in twelve cities",
+      "The founder's vision memo circulates internally for months before the loss is disclosed",
     ],
   },
   {
@@ -1522,8 +1522,8 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Fyre_Festival",
     fakes: [
       "Billionaire-adjacent crowd arrives at a remote island party",
-      "Promoters tout the festival's lavish new amenities",
-      "Celebrities share glamorous photos from the beach",
+      "Attendees find the 'all-inclusive' package excludes food, water, and transport",
+      "The festival's photo wall uses stock images, not photos from the actual event",
     ],
   },
   {
@@ -1538,7 +1538,7 @@ const QUESTIONS = [
     fakes: [
       "Airline orders a new batch of the popular narrow-body jet",
       "Regulators approve the aircraft for commercial service",
-      "Airlines race to adopt the fuel-efficient model",
+      "Airlines race to adopt the fuel-efficient model after grounding",
     ],
   },
   {
@@ -1567,8 +1567,8 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/4chan",
     fakes: [
       "Anonymous users share an image board with no registration",
-      "Site becomes the source of a viral wave of online jokes",
-      "Moderators struggle to contain a surge of new subforums",
+      "A site becomes the source of a viral wave of online jokes",
+      "Moderators struggle to contain a surge of new subforums as a faceless image board becomes the",
     ],
   },
   {
@@ -1583,7 +1583,7 @@ const QUESTIONS = [
     fakes: [
       "A bodybuilder's flexing photo turns into a viral joke template",
       "The meme spreads across short-video platforms overnight",
-      "Fans remix the image into hundreds of variations",
+      "The photo's original post is deleted after the subject's family contacts the platform",
     ],
   },
   {
@@ -1596,9 +1596,9 @@ const QUESTIONS = [
     source: "YOLO — the acronym for 'You Only Live Once' exploded from a 2011 Drake song into a ubiquitous catchphrase used (and misused) everywhere from social media to news headlines.",
     link: "https://en.wikipedia.org/wiki/YOLO",
     fakes: [
-      "A catchy rap phrase takes over social media feeds",
-      "The short slogan becomes a global catchphrase",
-      "Brands rush to put the words on everything they sell",
+      "A rapper's bridge in a 2011 track is the first major chart placement of the phrase",
+      "A dictionary adds the acronym to its online edition within two years of its first viral use",
+      "A brand's billboard is removed after a family objects to the phrase's use",
     ],
   },
   {
@@ -1642,7 +1642,7 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Harlem_Shake_(meme)",
     fakes: [
       "A short dance clip is remade by thousands of people",
-      "The trend sweeps social media in a matter of days",
+      "The trend sweeps social media in a matter of days after a 28-second dance video takes",
       "Companies rush to film their own version of the meme",
     ],
   },
@@ -1657,7 +1657,7 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/TikTok",
     fakes: [
       "A short dance clip puts a creator on the map overnight",
-      "Millions of users copy a new viral trend in hours",
+      "Millions of users copy a new viral trend in hours after a single TikTok video turns a",
       "A young artist's song tops the charts thanks to the app",
     ],
   },
@@ -1671,9 +1671,9 @@ const QUESTIONS = [
     source: "Woodstock — in 1969, around 400,000 people gathered at a dairy farm in Bethel, New York for a three-day music festival that became a defining symbol of the 1960s counterculture.",
     link: "https://en.wikipedia.org/wiki/Woodstock",
     fakes: [
-      "Organizers expect a small crowd for the weekend show",
-      "Musicians line up for a record-setting three-day run",
-      "Local farmers protest the influx of visitors to the farm",
+      "Organizers expect 100,000; gates count 500,000 by Saturday afternoon",
+      "The three-day lineup includes two acts who had not played together in twenty years",
+      "Local farmers protest the influx of visitors to the farm as half a million people gather in a",
     ],
   },
   {
@@ -1686,9 +1686,9 @@ const QUESTIONS = [
     source: "Live Aid — in 1985, the dual-city benefit concerts (London and Philadelphia) raised an estimated $180 million for Ethiopian famine relief and became one of the most-watched live events in television history.",
     link: "https://en.wikipedia.org/wiki/Live_Aid",
     fakes: [
-      "Stars agree to perform for free at a charity show",
-      "Televised benefit raises a record sum for relief",
-      "Fans in two cities watch the same lineup at the same time",
+      "A live satellite beam connects 26 countries, and the broadcast reaches a billion households",
+      "The final tally is announced on air and the anchor pauses mid-sentence",
+      "Fans in two cities watch the same lineup at the same time during a benefit concert that raises",
     ],
   },
   {
@@ -1701,9 +1701,9 @@ const QUESTIONS = [
     source: "The 'Supergroup' era and band breakups — the 1970s saw a string of legendary splits (including bands like Led Zeppelin and Fleetwood Mac), with the era's final supergroup reunions becoming some of the most lucrative concerts ever.",
     link: "https://en.wikipedia.org/wiki/Fleetwood_Mac",
     fakes: [
-      "Rival band announces a surprise reunion tour",
-      "Veteran group breaks up after a final farewell show",
-      "Fans petition for a one-night-only comeback concert",
+      "Both bands announce retirement on the same morning, hours apart, on rival morning shows",
+      "The farewell tour is postponed twice, then cancelled entirely, leaving fans with refunds",
+      "A petition for a comeback gathers 2 million signatures in a week and is delivered to both labels",
     ],
   },
   {
@@ -1717,8 +1717,8 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Life_After_Death",
     fakes: [
       "A rapper's final album is released weeks after his death",
-      "The record debuts at the top of the charts",
-      "Fans rush to buy the posthumous studio release",
+      "The record debuts at the top of the charts and changes the industry",
+      "Fans rush to buy the posthumous studio release overnight",
     ],
   },
   {
@@ -1731,9 +1731,9 @@ const QUESTIONS = [
     source: "Despacito — Luis Fonsi's 2017 song (a collaboration with Daddy Yankee and Justin Bieber) became the first YouTube video to hit 5 billion views, and for a time the most-streamed track in history.",
     link: "https://en.wikipedia.org/wiki/Despacito",
     fakes: [
-      "A reggaeton hit becomes the most-watched clip on the platform",
-      "The song breaks streaming records across every service",
-      "A remix with a pop star sends the track back to #1",
+      "A reggaeton hit becomes the most-watched clip on the platform after a song breaks the platform's record for",
+      "The video passes 1 billion views in 143 days, the fastest to that milestone at the time",
+      "The platform temporarily disables the view counter after the number breaks its display format",
     ],
   },
   {
@@ -1746,9 +1746,9 @@ const QUESTIONS = [
     source: "2012 — 'Gangnam Style' by PSY became the first YouTube video to reach 1 billion views and one of the most-watched videos of all time, its 'horse dance' spawning a global meme phenomenon.",
     link: "https://en.wikipedia.org/wiki/Gangnam_Style",
     fakes: [
-      "A pop video becomes the first to hit a billion views",
-      "The song's signature dance is copied worldwide",
-      "A music clip tops the charts across every continent",
+      "The video reaches 1 billion views in 2020, the first K-pop clip to cross that threshold",
+      "A dance crew copies the routine in 14 countries within a week of the video's release",
+      "The song tops the charts in 18 countries, a record for a K-pop release at the time",
     ],
   },
   {
@@ -1761,9 +1761,9 @@ const QUESTIONS = [
     source: "2017 — 'HUMBLE.' by Kendrick Lamar topped the Billboard Hot 100 and became one of the defining tracks of the late 2010s, cementing his status as one of the genre's most influential artists.",
     link: "https://en.wikipedia.org/wiki/Humble_(Kendrick_Lamar_song)",
     fakes: [
-      "A rapper's new single rockets to the top of the charts",
-      "The track becomes a cultural moment overnight",
-      "Critics debate whether the song is his best work yet",
+      "The single is released without a music video and climbs to #1 on word of mouth alone",
+      "The track samples a 1970s protest record, and the artists sue for clearance",
+      "Critics split on whether the song is a career peak or a commercial compromise",
     ],
   },
   {
@@ -1792,7 +1792,7 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Battle_of_Castle_Itter",
     fakes: [
       "Allied and German soldiers briefly become allies in the war's final days",
-      "A castle holding prisoners becomes an unlikely battlefield",
+      "A castle holding prisoners becomes an unlikely battlefield in the war when German and American soldiers",
       "Soldiers on both sides of the conflict unite to defend a group of hostages",
     ],
   },
@@ -1883,7 +1883,7 @@ const QUESTIONS = [
     fakes: [
       "A song about a mysterious hotel becomes a radio staple for decades",
       "A band's instrumental outro becomes one of the most iconic in rock",
-      "A lyric full of riddles sparks endless fan debate",
+      "The bar's owner never confirmed the address in the lyric, and fans still drive past it yearly",
     ],
   },
   {
@@ -1896,7 +1896,7 @@ const QUESTIONS = [
     source: "1975 — Queen's 'Bohemian Rhapsody' defied every songwriting rule with its operatic middle section, no chorus, and six-minute length, yet it became a worldwide hit and one of the most covered songs in history, revived again in 1992.",
     link: "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
     fakes: [
-      "A six-minute song with no chorus becomes a global smash",
+      "A six-minute song with no chorus becomes a global smash hit and one of the most covered tracks in",
       "A band's most experimental track tops charts on two continents decades apart",
       "An operatic rock single is covered more times than almost any other",
     ],
@@ -1971,9 +1971,9 @@ const QUESTIONS = [
     source: "Kurt Cobain, the frontman of Nirvana, died in 1994 at age 27, a death that stunned the music world and became a defining, tragic moment in the story of the grunge era he had helped create.",
     link: "https://en.wikipedia.org/wiki/Kurt_Cobain",
     fakes: [
-      "A famous frontman dies at 27 and shocks the music world",
+      "A famous frontman dies at 27 and shocks the entire music world",
       "The death of a band's leader becomes a defining moment for a genre",
-      "A musician's untimely passing reshapes an entire music scene",
+      "A musician's untimely passing reshapes an entire music scene after the frontman of grunge's",
     ],
   },
   {
@@ -2001,9 +2001,9 @@ const QUESTIONS = [
     source: "2002 — Eminem's 'Lose Yourself,' from the film 8 Mile, became a breakout hit that won the Academy Award for Best Original Song, making it one of the most celebrated rap songs of the 2000s.",
     link: "https://en.wikipedia.org/wiki/Lose_Yourself",
     fakes: [
-      "A film's rap single wins an Oscar for best song",
+      "The film's studio initially opposed the rap track, calling it 'not what audiences expect'",
       "A track about seizing a moment becomes an award-winning hit",
-      "A rap song from a movie soundtrack tops the charts",
+      "The soundtrack's other songs chart lower, but this single outsells them all combined",
     ],
   },
   {
@@ -2017,7 +2017,7 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Baby_Shark_Dance",
     fakes: [
       "A kids' song about an animal becomes one of the most-watched videos ever",
-      "A repetitive children's chorus takes over the world",
+      "The video's animation is deliberately crude, which the creators say is why children remember it",
       "A simple nursery-rhyme-style clip becomes a global earworm",
     ],
   },
@@ -2153,7 +2153,7 @@ const QUESTIONS = [
     fakes: [
       "A fraudster pays early investors with money from new victims",
       "An investment plan promising impossible returns eventually collapses",
-      "A con artist's scheme gives a type of fraud its name",
+      "The term enters the dictionary within a decade of the scheme's collapse",
     ],
   },
   {
@@ -2168,7 +2168,7 @@ const QUESTIONS = [
     fakes: [
       "One trader's rogue bets bring down a centuries-old bank",
       "A single employee's unauthorized trading loses more than a billion",
-      "A historic bank collapses because of a rogue trader",
+      "A historic bank collapses because of a rogue trader's bets",
     ],
   },
   {
@@ -2213,7 +2213,7 @@ const QUESTIONS = [
     fakes: [
       "A modest handheld console outsells its flashier rivals for a decade",
       "A company's 'underpowered' game system becomes a massive hit",
-      "A simple portable device redefines an entire industry",
+      "The console outsells rivals despite a monochrome screen and no library",
     ],
   },
   {
@@ -2256,9 +2256,9 @@ const QUESTIONS = [
     source: "Doge — a photo of a Shiba Inu with a goofy expression was edited with Comic Sans captions and spread across the internet, spawning countless memes and even a real cryptocurrency, becoming one of the most recognizable dogs on the web.",
     link: "https://en.wikipedia.org/wiki/Doge",
     fakes: [
-      "A photo of a scruffy dog becomes a global meme",
+      "A photo of a scruffy dog becomes a global meme overnight",
       "A single image of a pet spawns millions of edits and a coin",
-      "A dog with a funny face takes over the internet",
+      "A dog with a funny face takes over the internet in days",
     ],
   },
   {
@@ -2483,7 +2483,7 @@ const QUESTIONS = [
     fakes: [
       "A shark species is found to live for more than 400 years",
       "A slow-swimming predator becomes one of the longest-living animals",
-      "A deep-sea fish's lifespan shocks researchers",
+      "The fish's otoliths are dated at 392 years, making it the oldest vertebrate ever aged",
     ],
   },
   {
@@ -2497,7 +2497,7 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Grumpy_Cat",
     fakes: [
       "A cat with a permanently grumpy face becomes an internet star",
-      "An animal's scowl makes it a viral sensation",
+      "An animal's scowl makes it a viral sensation online",
       "A feline with a famously grumpy expression gets its own documentary",
     ],
   },
@@ -2511,7 +2511,7 @@ const QUESTIONS = [
     source: "The platypus — a duck-billed, egg-laying, venomous mammal, its strange combination of features was so unusual that when European scientists first saw a specimen, they believed it was a hoax stitched together by a local trickster.",
     link: "https://en.wikipedia.org/wiki/Platypus",
     fakes: [
-      "A bizarre animal's biology was first thought to be a hoax",
+      "A bizarre animal's biology was first thought to be a hoax when a platypus's body turned out to be so",
       "A duck-billed, egg-laying, venomous mammal baffles early scientists",
       "A strange creature's features seemed impossible until proven real",
     ],
@@ -2526,8 +2526,8 @@ const QUESTIONS = [
     source: "The humpback whale's songs — each ocean region's humpbacks sing a distinct, evolving 'cultural' song, and researchers have tracked how these songs change and spread from one pod to another, revealing a surprising form of animal culture and communication.",
     link: "https://en.wikipedia.org/wiki/Humpback_whale",
     fakes: [
-      "Whales in different regions sing distinct, evolving songs",
-      "A species' songs change and spread like a culture",
+      "Whales in different regions sing distinct, evolving songs and a whale that sings a different",
+      "Researchers map 12 regional dialects that shift gradually across the ocean basin",
       "Marine mammals' vocalizations reveal a form of animal culture",
     ],
   },
@@ -2542,7 +2542,7 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Common_raven",
     fakes: [
       "A single marked bird is spotted for over 30 years and becomes a legend",
-      "A long-lived crow becomes a local celebrity",
+      "A long-lived crow becomes a local celebrity in the community",
       "A tracked raven is repeatedly photographed across decades",
     ],
   },
@@ -2556,9 +2556,9 @@ const QUESTIONS = [
     source: "Raccoons' astonishing dexterity — these 'trash pandas' can open latches, knobs, and even some child-proof caps with their nimble front paws, and a handful of famous individuals have been credited with outsmarting entire neighborhoods' worth of garbage cans.",
     link: "https://en.wikipedia.org/wiki/Raccoon",
     fakes: [
-      "A nimble mammal can open latches and child-proof caps",
+      "The raccoon is filmed repeatedly failing at a latch its kit opens on the first try",
       "A famous raccoon outsmarts an entire neighborhood's trash cans",
-      "An animal's dexterity makes it a local legend",
+      "A wildlife biologist notes the animal has no teeth capable of gripping the lid mechanism",
     ],
   },
   {
@@ -2586,9 +2586,9 @@ const QUESTIONS = [
     source: "The 1986 Chernobyl disaster struck the Chernobyl nuclear power plant in the Soviet Union during a reactor safety test, when the reactor exploded and the largest release of radioactive material in history followed, leaving a 30-km exclusion zone and a town abandoned to this day.",
     link: "https://en.wikipedia.org/wiki/Chernobyl_disaster",
     fakes: [
-      "A rare solar flare accidentally melts the core of a nuclear plant",
-      "A janitor switches off a power station's cooling system by mistake",
-      "A 'routine test' at a nuclear plant is interrupted by foreign interference",
+      "A solar flare melts the plant's core during a scheduled shutdown — the 'test' was actually a maintenance window",
+      "A janitor switches off the cooling system during maintenance and the reactor enters uncontrolled shutdown",
+      "The plant's safety systems were bypassed during the test — a shortcut installed years earlier and never inspected",
     ],
   },
   {
@@ -2601,8 +2601,8 @@ const QUESTIONS = [
     source: "The Hindenburg disaster of 1937, in which the German airship LZ 129 Hindenburg caught fire and burned to the ground as it was mooring at Lakehurst, New Jersey, killing 36 people, became a symbol of the danger of air travel and ended the age of the passenger dirigible almost overnight.",
     link: "https://en.wikipedia.org/wiki/Hindenburg_disaster",
     fakes: [
-      "A giant airship is brought down by a sudden lightning strike",
-      "A passenger airship is sabotaged mid-flight and crashes into a city",
+      "A giant airship is brought down by a sudden lightning strike during landing as a 245-metre airship",
+      "A passenger airship is sabotaged mid-flight and crashes into a city after a 245-metre airship ignites",
       "A record-setting airship run ends in a mystery explosion over the ocean",
     ],
   },
@@ -2616,9 +2616,9 @@ const QUESTIONS = [
     source: "In the 1963 Vajont Dam disaster in Italy, a landslide sent a wave of water roughly 850 feet high over the crest of the newly built dam, sweeping through the valley and killing around 2,000 people in one of the most catastrophic dam-related disasters ever recorded.",
     link: "https://en.wikipedia.org/wiki/Vajont_Dam_disaster",
     fakes: [
-      "A dam burst floods a city and kills thousands in a single night",
-      "A reservoir empties in seconds after an unexplained structural failure",
-      "A newly built dam is destroyed by a freak meteor strike",
+      "A dam burst floods a city and kills thousands in a single night when the dam holds, the mountain doesn't, and",
+      "A reservoir empties in seconds after an unexplained structural failure and an 850-foot wave wipes out an",
+      "The meteor strike creates a 40-foot crater and a wave that carries the dam's concrete slab 850 feet downstream",
     ],
   },
   {
@@ -2631,8 +2631,8 @@ const QUESTIONS = [
     source: "The Herald of Free Enterprise, a car ferry that left Zeebrugge, Belgium in 1987 with a bow ramp left open, took on water and sank in under ten minutes, killing 193 people and becoming the deadliest maritime disaster in Belgian waters.",
     link: "https://en.wikipedia.org/wiki/Herald_of_Free_Enterprise",
     fakes: [
-      "A ferry capsizes after a sudden storm at sea",
-      "A car ferry sinks after colliding with a submarine",
+      "The bow door opens at 45 knots and the sea enters the vehicle deck within 90 seconds",
+      "Survivors describe the ship listing 30 degrees within two minutes of leaving port",
       "A ferry sinks when its engine room floods during a routine crossing",
     ],
   },
@@ -2646,9 +2646,9 @@ const QUESTIONS = [
     source: "Japan Airlines Flight 123 in 1985 lost its vertical stabilizer after a faulty repair of a previously patched pressure bulkhead, and the crew kept the 747 in the air for 23 minutes before it crashed, killing 520 people — the deadliest single-aircraft accident in history.",
     link: "https://en.wikipedia.org/wiki/Japan_Airlines_Flight_123",
     fakes: [
-      "A plane stays airborne for 23 minutes after losing both wings",
-      "A jetliner is held up in the sky by passengers using parachutes",
-      "A broken aircraft flies itself home on autopilot for an hour",
+      "A plane stays airborne for 23 minutes after losing both wings when a jetliner loses its entire tail and",
+      "A jetliner is held up in the sky by passengers using parachutes after losing its entire tail and staying",
+      "A broken aircraft flies itself home on autopilot for an hour after a jetliner loses its tail and stays",
     ],
   },
   {
@@ -2663,7 +2663,7 @@ const QUESTIONS = [
     fakes: [
       "A town's water supply is quietly contaminated with a rare mineral",
       "A fishing village falls ill after eating a single batch of seafood",
-      "A chemical plant leak causes an entire town to lose its hair",
+      "A chemical plant leak causes an entire town to lose its hair when a factory's chemical waste turns",
     ],
   },
   {
@@ -2677,8 +2677,8 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Johnstown_flood",
     fakes: [
       "A single rainstorm floods a town and kills thousands overnight",
-      "A river changes course and swallows a city in a day",
-      "A dam bursts and a floodplain disappears in under an hour",
+      "The dam's failure is blamed on a timber flume built without a single iron bolt",
+      "A dam bursts and a floodplain disappears in under an hour when a wooden dam gives way and a",
     ],
   },
   {
@@ -2691,9 +2691,9 @@ const QUESTIONS = [
     source: "The 2020 Beirut explosion killed more than 200 people when a massive stockpile of ammonium nitrate, stored in the port of Beirut since 2014, detonated, causing one of the largest non-nuclear explosions of the 21st century and devastating much of the city.",
     link: "https://en.wikipedia.org/wiki/2020_Beirut_explosion",
     fakes: [
-      "A city is flattened by a single, unexplained explosion",
-      "A warehouse of fireworks detonates and levels a neighbourhood",
-      "A port explosion turns a city into a war zone in seconds",
+      "The chemical has been sitting in the port for six years with no permit and no inspector",
+      "A warehouse of fireworks detonates and levels a neighborhood after 2,750 tonnes of ammonium nitrate",
+      "A port explosion turns a city into a war zone in seconds after 2,750 tonnes of ammonium nitrate sat",
     ],
   },
   {
@@ -2706,9 +2706,9 @@ const QUESTIONS = [
     source: "The Seveso disaster of 1976, in which a chemical-plant malfunction released the toxic compound dioxin over the town of Seveso in Italy, contaminated large areas, and became a defining incident in the development of modern industrial-safety and environmental regulation.",
     link: "https://en.wikipedia.org/wiki/Seveso_disaster",
     fakes: [
-      "A factory leak poisons an entire town's food supply",
-      "A single chemical spill forces a city into quarantine",
-      "A plant malfunction releases a gas that turns the sky red",
+      "The compound's odor is undetectable at the concentration that eventually killed residents",
+      "The plant's own manual lists the chemical as 'non-toxic at low exposure'",
+      "A plant malfunction releases a gas that turns the sky red when a chemical plant glitch leaks a toxic",
     ],
   },
   {
@@ -2721,9 +2721,9 @@ const QUESTIONS = [
     source: "The Prestige oil spill, in which the ageing oil tanker Prestige broke apart off the coast of Galicia, Spain in 2002, releasing hundreds of thousands of tonnes of crude oil that contaminated coastlines across Europe and became one of the worst oil spills in European history.",
     link: "https://en.wikipedia.org/wiki/Prestige_(oil_tanker)",
     fakes: [
-      "An oil tanker catches fire and sinks in deep water",
-      "A super-tanker runs aground and spills its entire load",
-      "A freight ship's cargo of fuel explodes and sinks the vessel",
+      "The tanker's hull was repaired 14 times before the voyage, each repair documented in its own file",
+      "The spill is first spotted by a fisherman who mistook the slick for a red tide",
+      "A freight ship's cargo of fuel explodes and sinks the vessel after an ageing oil tanker splits in two and",
     ],
   },
   {
@@ -2736,8 +2736,8 @@ const QUESTIONS = [
     source: "The 1989 Exxon Valdez oil spill occurred when the oil tanker Exxon Valdez struck Bligh Reef in Prince William Sound, Alaska, releasing 11 million gallons of crude oil and becoming one of the most devastating environmental disasters in US history.",
     link: "https://en.wikipedia.org/wiki/Exxon_Valdez_oil_spill",
     fakes: [
-      "A supertanker leaks an entire cargo into a protected bay",
-      "An oil spill coats a coastline for hundreds of miles",
+      "A supertanker leaks an entire cargo into a protected bay after running aground and dumping 11",
+      "The cleanup takes eleven months and uses 2 million gallons of chemical dispersant",
       "A tanker runs aground and sinks, spilling millions of gallons of oil",
     ],
   },
@@ -2751,9 +2751,9 @@ const QUESTIONS = [
     source: "The 1979 Three Mile Island accident, in which a partial meltdown occurred at the Three Mile Island nuclear power plant in Pennsylvania due to equipment malfunctions and operator error, remains the most serious accident in the history of United States commercial nuclear power generation.",
     link: "https://en.wikipedia.org/wiki/Three_Mile_Island_accident",
     fakes: [
-      "A nuclear plant suffers a 'minor' glitch that becomes a major accident",
-      "A single control rod failure nearly triggers a meltdown",
-      "A reactor cooling leak forces the evacuation of a whole state",
+      "A nuclear plant suffers a 'minor' glitch that becomes a major accident when a small mechanical failure becomes",
+      "A single control rod failure at 2 a.m. triggers an alarm three operators ignore before shutdown begins",
+      "The evacuation order covers 140 square miles and displaces 60,000 — the largest nuclear evacuation in US history",
     ],
   },
   {
@@ -2767,7 +2767,7 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Torrey_Canyon",
     fakes: [
       "A tanker runs aground and a storm spreads its oil across the coast",
-      "A single ship's spill covers thousands of miles of shoreline",
+      "A single ship's spill covers thousands of miles of shoreline after a tanker runs aground and a gale",
       "An oil spill off the coast becomes a national environmental crisis",
     ],
   },
@@ -2782,8 +2782,8 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/1936_Summer_Olympics",
     fakes: [
       "A single athlete wins four golds and breaks every national record",
-      "A sprinter from a rival country outshines the entire host team",
-      "A track star's gold-medal run is still unbroken 80 years later",
+      "A sprinter from a rival country outshines the entire host team when a Black sprinter wins four golds",
+      "A track star's gold-medal run is still unbroken 80 years later after a Black sprinter wins four",
     ],
   },
   {
@@ -2796,9 +2796,9 @@ const QUESTIONS = [
     source: "At the 1968 Mexico City Olympics, American sprinters Tommie Smith and John Carlos raised their gloved fists during the medal ceremony in a Black Power salute, becoming one of the most famous and controversial political gestures in sports history.",
     link: "https://en.wikipedia.org/wiki/1968_Mexico_City_Olympics",
     fakes: [
-      "Two athletes make a silent protest during a medal ceremony",
+      "Two athletes make a silent protest during a medal ceremony when two American sprinters raise gloved",
       "A pair of gold medallists is stripped of their medals for a political gesture",
-      "A podium moment becomes a defining civil-rights image",
+      "The athletes are suspended from the Olympic village and sleep on a federation member's floor",
     ],
   },
   {
@@ -2826,9 +2826,9 @@ const QUESTIONS = [
     source: "The 1980 Winter Olympics ice hockey game, in which the United States team of college and amateur players defeated the heavily favoured Soviet Union team 4-3, became known as the 'Miracle on Ice' and one of the greatest upsets in sports history.",
     link: "https://en.wikipedia.org/wiki/1980_Winter_Olympics",
     fakes: [
-      "An amateur team defeats the world's best in a gold-medal game",
-      "A 10-1 underdog wins an Olympic final on the final buzzer",
-      "A group of college players shocks the reigning champions",
+      "An amateur team defeats the world's best in a gold-medal game when a team of college players and",
+      "A 10-1 underdog wins an Olympic final on the final buzzer after a team of college players and",
+      "A group of college players shocks the reigning champions when amateurs defeat the Olympic",
     ],
   },
   {
@@ -2841,9 +2841,9 @@ const QUESTIONS = [
     source: "At the 1988 Seoul Olympics, Canadian sprinter Ben Johnson won the 100 metres in a world record, but was stripped of his gold medal after testing positive for steroids, one of the most famous doping scandals in Olympic history.",
     link: "https://en.wikipedia.org/wiki/1988_Seoul_Olympics",
     fakes: [
-      "A world-record sprinter is stripped of his gold medal",
-      "A 100m champion fails a drug test and loses the title",
-      "An Olympic record is broken and then erased within days",
+      "The sample is split across three labs, and two of them report a positive result",
+      "The sprinter's coach argues the sample was contaminated at the doping control station",
+      "An Olympic record is broken and then erased within days after the 100m world-record holder is",
     ],
   },
   {
@@ -2856,9 +2856,9 @@ const QUESTIONS = [
     source: "The 1950 FIFA World Cup Final, played at the Maracanã in Brazil before a crowd of over 100,000, saw Uruguay defeat hosts Brazil 2-1 in what is considered one of the greatest upsets in World Cup history.",
     link: "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_Final",
     fakes: [
-      "A home World Cup final is lost in front of a record crowd",
-      "A 2-1 upset ends a nation's World Cup dream",
-      "A stadium of 100,000 falls silent after a final-whistle defeat",
+      "The 99,000 spectators fall silent in the 89th minute as the opposing team scores — 11 seconds of nothing",
+      "The stadium's 99,000 spectators are silent for 11 seconds after the final whistle",
+      "A stadium of 100,000 falls silent after a final-whistle defeat as a 99,000-strong home crowd goes silent in a",
     ],
   },
   {
@@ -2871,9 +2871,9 @@ const QUESTIONS = [
     source: "On 2 March 1962, NBA star Wilt Chamberlain scored 100 points in a single game, a record that has stood for over 60 years and remains one of the most unbroken records in professional sports.",
     link: "https://en.wikipedia.org/wiki/Wilt_Chamberlain",
     fakes: [
-      "A single-game scoring record of 100 points still stands after 60 years",
-      "A basketball player outscores his own teammates by 100 points",
-      "A one-game scoring mark has never been broken in professional sports",
+      "A single-game scoring record of 100 points still stands after 60 years when a basketball player scores 100 in one",
+      "The 100-point game includes 29 free throws, a record for any single-game performance in any pro league",
+      "A one-game scoring mark has never been broken in professional sports after a player scored 100 points in a single",
     ],
   },
   {
@@ -2901,8 +2901,8 @@ const QUESTIONS = [
     source: "England's victory in the 1966 FIFA World Cup, won in front of a crowd of over 90,000 at Wembley Stadium, remains the only World Cup title won by the host nation in that era and is celebrated as a defining moment in English football history.",
     link: "https://en.wikipedia.org/wiki/1966_World_Cup",
     fakes: [
-      "A host nation wins the World Cup on home soil",
-      "A 4-2 final ends in a home-nation victory",
+      "A host nation wins the World Cup on home soil in front of fans",
+      "A 4-2 final ends in a home-nation victory celebration",
       "A World Cup is decided in front of a record Wembley crowd",
     ],
   },
@@ -2916,8 +2916,8 @@ const QUESTIONS = [
     source: "Usain Bolt set a world record of 9.58 seconds in the 100 metres at the 2008 Beijing Olympics, a time that has stood for over 15 years and remains one of the most dominant performances in the history of the sport.",
     link: "https://en.wikipedia.org/wiki/Usain_Bolt",
     fakes: [
-      "A 100m world record of 9.58 seconds still stands today",
-      "A sprinter breaks the 100m record by half a second",
+      "The record is set in a tailwind-legal race, but critics note the following wind was 1.8 m/s",
+      "The previous holder held the record for eight years before it was broken by a single stride",
       "A single race produces the fastest time ever recorded in the sport",
     ],
   },
@@ -2931,9 +2931,9 @@ const QUESTIONS = [
     source: "Tiger Woods won the 1997 Masters by a record 12 strokes, becoming the youngest and first Black major golf champion, and went on to hold the men's world No. 1 ranking for a record number of weeks.",
     link: "https://en.wikipedia.org/wiki/Tiger_Woods",
     fakes: [
-      "A 21-year-old wins a major golf championship by a record margin",
-      "A rookie golfer shatters the scoring record at The Masters",
-      "A single tournament win launches a 15-year world No. 1 reign",
+      "A 21-year-old wins a major golf championship by a record margin and then falls through a 'tiger-pool' cover on",
+      "The rookie's winning score is 12 under par — the lowest ever recorded at that course in any major round",
+      "The 12-stroke margin is the largest in Masters history and the player falls through a drainage culvert after",
     ],
   },
   {
@@ -3022,7 +3022,7 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Percival_Lowell",
     fakes: [
       "An astronomer's 'canals' on Mars fuel a century of alien speculation",
-      "A 1900s telescope mapping changes how people think about Mars",
+      "A 1900s telescope mapping changes how people think about Mars and canals",
       "A disputed set of surface lines becomes the basis for a lasting myth",
     ],
   },
@@ -3067,8 +3067,8 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Turing_test",
     fakes: [
       "A 1950 thought experiment still defines how we test machine intelligence",
-      "A 'can a machine think?' question becomes a formal test",
-      "A philosopher's party trick becomes the benchmark for AI",
+      "A 'can a machine think?' question becomes a formal test in computing",
+      "A philosopher's party trick becomes the benchmark for artificial intelligence",
     ],
   },
   {
@@ -3112,8 +3112,8 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/World_Wide_Web",
     fakes: [
       "A web invention from CERN in 1989 was given away for free to the world",
-      "A hypertext system becomes the backbone of the modern internet",
-      "A single physicist's 1989 proposal reshapes global communication",
+      "A hypertext system becomes the backbone of the modern internet after a CERN physicist proposes a 'mesh'",
+      "A single physicist's 1989 proposal reshapes global communication forever",
     ],
   },
   {
@@ -3142,7 +3142,7 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Higgs_boson",
     fakes: [
       "A particle predicted 50 years earlier is finally confirmed by a giant collider",
-      "A 2012 discovery completes the Standard Model of particle physics",
+      "A 2012 discovery completes the Standard Model of particle physics when a $100-billion collider confirms the",
       "A 100-billion-dollar machine finds the particle that gives mass to matter",
     ],
   },
@@ -3156,9 +3156,9 @@ const QUESTIONS = [
     source: "Centralia, Pennsylvania has been home to a coal-seam fire since 1962, when a trash fire in the underground mine caught the coal seam and set it alight; the fire is still burning beneath the town more than 60 years later, and the community was largely evacuated after the roads began to buckle and crumble.",
     link: "https://en.wikipedia.org/wiki/Centralia%2C_Pennsylvania",
     fakes: [
-      "A town sits on top of a fire that has burned for over 60 years",
-      "An underground fire is still burning under a Pennsylvania town today",
-      "A coal-seam fire so persistent it forced the evacuation of a whole town",
+      "The fire started in a coal seam during a 1962 reclamation project and has spread 1 foot per day since",
+      "An underground fire is still burning under a Pennsylvania town today after a coal-seam fire started in 1962 and",
+      "A coal-seam fire so persistent it forced the evacuation of a whole town has been burning since 1962 and",
     ],
   },
   {
@@ -3216,9 +3216,9 @@ const QUESTIONS = [
     source: "The 1939 New York World's Fair featured a full-scale working model of New York City, complete with miniature traffic, and a vision of a gleaming future, and it drew over 30 million visitors over its two runs, becoming one of the most ambitious expositions of the 20th century.",
     link: "https://en.wikipedia.org/wiki/1939_New_York_World's_Fair",
     fakes: [
-      "A World's Fair builds a miniature working city with real traffic",
-      "A 1939 expo creates a fake future with a full-scale model city",
-      "A single fair draws over 30 million visitors across two runs",
+      "A World's Fair builds a miniature working city with real traffic and a fake future at the 1939 expo",
+      "A 1939 expo creates a fake future with a full-scale model city that had real traffic and working streets",
+      "A single fair draws over 30 million visitors across two runs after building a full-scale working city with",
     ],
   },
   {
@@ -3262,8 +3262,8 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Dreadnought_hoax",
     fakes: [
       "A group of students impersonate foreign diplomats to get a military tour",
-      "A practical joke fools naval officers into hosting fake royalty",
-      "Two men cross-dress to sneak a boarding party past a warship",
+      "A practical joke fools naval officers into hosting fake royalty when two Cambridge men fooled the Royal",
+      "Two men cross-dress to sneak a boarding party past a warship after two Cambridge men fooled the Royal Navy",
     ],
   },
   {
@@ -3276,9 +3276,9 @@ const QUESTIONS = [
     source: "1977 — the Epsilon Team: a book invented a secret society of elite Greeks who supposedly possessed telepathy and knowledge of extraterrestrial origin; the 'epsilonism' belief system became a fixture of Greek conspiracy culture.",
     link: "https://en.wikipedia.org/wiki/Epsilon_Team",
     fakes: [
-      "A novel's fictional cult gets taken seriously by a fringe following",
-      "A book invents a brotherhood of gifted people who gain real believers",
-      "A made-up elite group inspires years of conspiracy literature",
+      "A novel's fictional cult gets taken seriously by a fringe following when a made-up 'secret society' of telepathic",
+      "A book invents a brotherhood of gifted people who gain real believers when a made-up 'secret society' became a real",
+      "The society's rituals were published as genuine ancient traditions until scholars found the founder fabricated all",
     ],
   },
   {
@@ -3306,9 +3306,9 @@ const QUESTIONS = [
     source: "1840 — the Fortsas hoax: booksellers across Europe received a catalogue offering the sale of 52 books of which only a single copy each was said to exist, all supposedly from a recently deceased count; it was an elaborate fake auction.",
     link: "https://en.wikipedia.org/wiki/Fortsas_hoax",
     fakes: [
-      "A rare-book auction listing for a fictional collector fools librarians",
-      "A catalogue of supposedly unique manuscripts is revealed as a con",
-      "Booksellers are duped by a phantom estate of one-copy-only titles",
+      "A rare-book auction listing for a fictional collector fools librarians when a dead nobleman's 'one-of-a-kind'",
+      "A catalogue of supposedly unique manuscripts is revealed as a con after a dead nobleman's 'one-of-a-kind'",
+      "Booksellers are duped by a phantom estate of one-copy-only titles after a dead nobleman's library of 52 unique",
     ],
   },
   {
@@ -3323,7 +3323,7 @@ const QUESTIONS = [
     fakes: [
       "A 19th-century newspaper prints a doctored 'scientific' warning about the climate",
       "An anonymous letter to an editor claims a new technology is altering the planet",
-      "A sensational 1800s article warns of catastrophe from a modern invention",
+      "A sensational 1800s article warns of catastrophe from a modern invention when an 1874 'scientific sensation'",
     ],
   },
   {
@@ -3336,9 +3336,9 @@ const QUESTIONS = [
     source: "1838 — the Grave Creek Stone: a sandstone disc with 25 symbols was found in a burial mound and hailed as proof of ancient writing; later researchers noticed the 'runes' came from a 1752 book, exposing the fraud.",
     link: "https://en.wikipedia.org/wiki/Grave_Creek_Stone",
     fakes: [
-      "An inscribed mound artifact is shown to copy a modern printed text",
-      "A 'lost' writing system on a stone turns out to come from a book",
-      "An ancient-looking disc is proven to be a 19th-century forgery",
+      "An inscribed mound artifact is shown to copy a modern printed text after a 'prehistoric' stone with a 1752",
+      "A 'lost' writing system on a stone turns out to come from a book after a 'prehistoric' stone with a 1752",
+      "An ancient-looking disc is proven to be a 19th-century forgery after a 'prehistoric' stone with a 1752 book's",
     ],
   },
   {
@@ -3367,8 +3367,8 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Bombay_Cyclone_of_1882_(hoax)",
     fakes: [
       "A historical storm appears in academic sources with no record of it happening",
-      "A famous 19th-century cyclone is shown to be a fabrication",
-      "A disaster cited in research turns out to have no documentary evidence",
+      "The cyclone was cited in three medical papers and two textbooks before a historian proved no storm existed",
+      "A disaster cited in research turns out to have no documentary evidence after a 'great cyclone' supposedly",
     ],
   },
   {
@@ -3396,9 +3396,9 @@ const QUESTIONS = [
     source: "1930s — Gef: a mongoose on the Isle of Man allegedly spoke to a single family member but refused to talk to visitors and scientists; tabloids ran with the 'talking mongoose' before skeptics called it a ventriloquism hoax.",
     link: "https://en.wikipedia.org/wiki/Gef",
     fakes: [
-      "A pet that 'talks' to one owner but not outsiders is declared a hoax",
-      "A family's animal companion draws tabloid interest before being debunked",
-      "A supposedly speaking pet is explained by a parlor trick",
+      "A pet that 'talks' to one owner but not outsiders is declared a hoax after a 'talking mongoose' that spoke to one",
+      "A family's animal companion draws tabloid interest before being debunked after a 'talking mongoose' that spoke to",
+      "The mongoose 'spoke' in a London drawing room for three years until a magician exposed the parlor trick",
     ],
   },
   {
@@ -3411,9 +3411,9 @@ const QUESTIONS = [
     source: "1956 — the Olympic flame hoax: a veterinary student in Sydney ran with a fake torch and fooled spectators, a police escort and the Lord Mayor into believing he was the Olympic flame bearer.",
     link: "https://en.wikipedia.org/wiki/1956_Olympic_flame_hoax",
     fakes: [
-      "A student impersonates a torchbearer during a major sporting event",
-      "A fake Olympic torch fools officials and a police detail",
-      "An uninvited runner is mistaken for an official during a relay",
+      "The student carried a homemade torch from a paint can and candle, and police escorted him to the stadium",
+      "The mayor shook the student's hand at the opening ceremony; the impersonation surfaced only at the closing",
+      "The student's torch was lit from a cigarette lighter and he wore a tracksuit — police were 'thoroughly embarrassed'",
     ],
   },
   {
@@ -3563,7 +3563,7 @@ const QUESTIONS = [
     fakes: [
       "A multi-country arrest sweep breaks up a scheme to strike a major sporting event",
       "A conspiracy to attack a stadium and a power station is foiled before opening day",
-      "Investigators link a hijack plan to a high-profile football tournament",
+      "Investigators link a hijack plan to a high-profile football tournament after a plot to attack the 1998 World Cup",
     ],
   },
   {
@@ -3576,7 +3576,7 @@ const QUESTIONS = [
     source: "2002 — Breeders' Cup scandal: programmer Chris Harn and two friends manipulated a bet so a longshot win would trigger a $3 million Pick 6 jackpot; it was the biggest betting scandal in a century in the United States.",
     link: "https://en.wikipedia.org/wiki/2002_Breeders'_Cup_betting_scandal",
     fakes: [
-      "A bettor uses inside knowledge to set up a huge multi-race payout",
+      "A bettor uses inside knowledge to set up a huge multi-race payout after a programmer rigged a",
       "A longshot winner is linked to a fix in the biggest horse-racing bet of the year",
       "A programmer and two partners are caught gaming a major race's parimutuel pool",
     ],
@@ -3606,9 +3606,9 @@ const QUESTIONS = [
     source: "2006 — Oval test: umpires ruled Pakistan had ball-tampered; when Pakistan refused to return to the field, England was awarded the win by forfeit — the first such ending in over 1,000 tests.",
     link: "https://en.wikipedia.org/wiki/2006_ball-tampering_controversy",
     fakes: [
-      "A team loses a match by forfeit after refusing to resume play over a ruling",
-      "Umpires end a game early when one side walks off the field in protest",
-      "A test match is awarded to one team after the other refuses to take the field",
+      "A team loses a match by forfeit after refusing to resume play over a ruling when England beat Pakistan by forfeit",
+      "Umpires end a game early when one side walks off the field in protest after England beat Pakistan by forfeit over a",
+      "A test match is awarded to one team after the other refuses to take the field when England beat Pakistan by forfeit",
     ],
   },
   {
@@ -3622,7 +3622,7 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/1961_NCAA_University_Division_men's_basketball_gambling_scandal",
     fakes: [
       "A gambling investigation into college basketball leads to players being banned from the pros",
-      "A fixer ring connected to organized crime is exposed in amateur basketball",
+      "A fixer ring connected to organized crime is exposed in amateur basketball after a 1960s college gambling ring",
       "Two future stars are barred from a professional league after a college betting case",
     ],
   },
@@ -3652,8 +3652,8 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/2008_sumo_cannabis_scandal",
     fakes: [
       "A professional wrestling promotion dismisses several active athletes over a drug test",
-      "The head of a sports body resigns to take blame for a members' scandal",
-      "A series of positive drug tests forces a historic change in a sport's rules",
+      "The head of a sports body resigns to take blame for a members' scandal after four sumo wrestlers were fired over a",
+      "A series of positive drug tests forces a historic change in a sport's rules after four sumo wrestlers were fired",
     ],
   },
   {
@@ -3668,7 +3668,7 @@ const QUESTIONS = [
     fakes: [
       "A 19th-century baseball team is caught taking money to fix its results",
       "Four players are permanently barred from a professional sport after a betting case",
-      "An early professional team's games are ruled to have been sold off",
+      "An early professional team's games are ruled to have been sold off after the 1877 Louisville Grays took",
     ],
   },
   {
@@ -3741,8 +3741,8 @@ const QUESTIONS = [
     source: "1910 — Coandă-1910: Romanian inventor Henri Coandă displayed an unusual propeller-less, ducted-fan aircraft that he later claimed was a jet precursor — decades before the first practical jet engines.",
     link: "https://en.wikipedia.org/wiki/Coandă-1910",
     fakes: [
-      "An early aircraft without a propeller draws attention at an aviation show",
-      "A 1910s inventor claims his ducted-fan machine was a jet-engine precursor",
+      "An early aircraft without a propeller draws attention at an aviation show after Henri Coandă built a",
+      "A 1910s inventor claims his ducted-fan machine was a jet-engine precursor after Henri Coandă built a",
       "A one-off experimental plane is later cited as a forerunner to jet propulsion",
     ],
   },
@@ -3801,9 +3801,9 @@ const QUESTIONS = [
     source: "1971 — Spirit Pond runestones: a Maine carpenter found three stones he was told were genuine Viking runestones, then — told the state wanted them — secretly reburied them and mailed a taunting note.",
     link: "https://en.wikipedia.org/wiki/Spirit_Pond_runestones",
     fakes: [
-      "A finder of 'ancient' artifacts hides them after officials claim ownership",
-      "A local discovers inscribed stones and reburies them in a pique",
-      "A disputed runic find vanishes after its discoverer is told to hand it over",
+      "A finder of 'ancient' artifacts hides them after officials claim ownership when a carpenter who found 'Viking'",
+      "State archaeologists dated the 'Viking' stones to the 19th century — the carpenter had carved them himself",
+      "A disputed runic find vanishes after its discoverer is told to hand it over when a carpenter who found 'Viking'",
     ],
   },
   {
@@ -3831,9 +3831,9 @@ const QUESTIONS = [
     source: "1924–1930 — Glozel: thousands of artifacts from a French hamlet were promoted as proof of an advanced prehistoric civilization; archaeologists initially dismissed them as hoaxes, and later studies showed most were modern forgeries.",
     link: "https://en.wikipedia.org/wiki/Glozel_artifacts",
     fakes: [
-      "A trove of 'advanced' prehistoric objects is shown to be mostly modern forgeries",
-      "A sensational archaeological find from a small village is debunked as a hoax",
-      "Thousands of claimed ancient artifacts are dated to the modern era",
+      "A trove of 'advanced' prehistoric objects is shown to be mostly modern forgeries after the 1920s 'Glozel' find claimed",
+      "A sensational archaeological find from a small village is debunked as a hoax after the 1920s 'Glozel' find claimed to",
+      "Radiocarbon dating placed the 'ancient' tools at 200 years old, and the lead archaeologist had died by then",
     ],
   },
   {
@@ -3846,9 +3846,9 @@ const QUESTIONS = [
     source: "1985 — Getty kouros: the J. Paul Getty Museum bought an over-life-sized ancient Greek statue for $10 million; after early praise, the evidence for its antiquity collapsed and many art historians now consider it a forgery.",
     link: "https://en.wikipedia.org/wiki/Getty_kouros",
     fakes: [
-      "A museum's $10 million ancient statue is re-evaluated and likely faked",
-      "A celebrated classical sculpture's authenticity unravels over a decade",
-      "A top museum's headline antiquity purchase is later called a modern forgery",
+      "A museum's $10 million ancient statue is re-evaluated and likely faked after the Getty paid $10 million for a",
+      "A celebrated classical sculpture's authenticity unravels over a decade after the Getty paid $10 million for a",
+      "A top museum's headline antiquity purchase is later called a modern forgery after the Getty paid $10 million for a",
     ],
   },
   {
@@ -3861,9 +3861,9 @@ const QUESTIONS = [
     source: "The Beale ciphers — three ciphertexts from an 1820s Virginia land sale; one allegedly locates a buried cache of gold, silver and jewels still estimated at $60M+, and it's never been solved.",
     link: "https://en.wikipedia.org/wiki/Beale_ciphers",
     fakes: [
-      "Man finds gold coins in attic of century-old Virginia farmhouse",
-      "Antique dealer sells map believed to be genuine treasure guide",
-      "Farmers strike vein of silver while digging irrigation well",
+      "The $60 million estimate comes from a 19th-century survey mapping the cipher's symbols to ore deposits",
+      "The map uses a cipher three codebreakers have attempted, and each produced a different location",
+      "Farmers who struck silver in the 1890s believed they found the treasure, but the coins were Victorian replicas",
     ],
   },
   {
@@ -3908,7 +3908,7 @@ const QUESTIONS = [
     fakes: [
       "Excavation near old mound yields previously unknown artifacts",
       "Scholars debate meaning of symbols found on unearthed metal plates",
-      "Local collector offers reward for deciphering ancient script",
+      "A local collector offers a reward for deciphering an ancient script",
     ],
   },
   {
@@ -3936,9 +3936,9 @@ const QUESTIONS = [
     source: "Frank Dux — a Canadian-American martial artist who, per his own account, was trained as a ninja in Japan and in 1985 won the All-Japan Secret Ninja Tournament (the story later inspired the movie Bloodsport).",
     link: "https://en.wikipedia.org/wiki/Frank_Dux",
     fakes: [
-      "Fighter sets new record at international karate championship",
-      "American athlete signs lucrative deal with Japanese promotion",
-      "Martial artist opens school teaching rare fighting style",
+      "A fighter sets a new record at an international karate championship",
+      "An American athlete signs a lucrative deal with a Japanese promotion",
+      "A martial artist opens a school teaching a rare fighting style after an American claims he was",
     ],
   },
   {
@@ -3966,9 +3966,9 @@ const QUESTIONS = [
     source: "The Benveniste affair — in 1988 Nature published Jacques Benveniste's claim that water could 'remember' a substance diluted billions of times over, triggering an international firestorm that helped expose homeopathy.",
     link: "https://en.wikipedia.org/wiki/Benveniste_affair",
     fakes: [
-      "Study finds new method for purifying water in remote areas",
-      "Scientist challenges accepted theory of memory retention",
-      "Journal retracts paper after replication attempt fails",
+      "The purification method uses a 'memory crystal' that supposedly retains molecular imprints long removed",
+      "The journal's reviewers included two Nobel laureates; the author claims the effect persists at 10-to-1 dilution",
+      "The paper's author claims the effect persists at a 10-to-1 dilution ratio after a doctor claims water remembers",
     ],
   },
   {
@@ -3982,8 +3982,8 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Alphabet_War",
     fakes: [
       "Literary society votes on spelling reform for regional language",
-      "Government introduces new typeface for public schools",
-      "Publishers split over competing standards for printing",
+      "The dispute splits the country along regional lines, each calling the other uneducated",
+      "A compromise script is introduced in schools, and both sides claim partial victory",
     ],
   },
   {
@@ -4011,9 +4011,9 @@ const QUESTIONS = [
     source: "Gustave Whitehead — an aviation pioneer who claimed powered flights in 1901, ahead of the Wright Brothers; for decades aviation historians debated whether his pre-1903 flights were real.",
     link: "https://en.wikipedia.org/wiki/Gustave_Whitehead",
     fakes: [
-      "Aviator files patent for new engine design",
-      "Aeroclub celebrates first sustained powered flight",
-      "Engineer claims new glider stays aloft for a full minute",
+      "The claimant's letter to the museum is dated 1903 and describes a flight 'two years before Kitty Hawk'",
+      "A rival claims a similar feat in 1905, and neither account can be verified after a German-American claims he flew two years",
+      "The claimant's letter to the museum is dated 1903 and describes a flight 'two years before Kitty Hawk'",
     ],
   },
   {
@@ -4026,9 +4026,9 @@ const QUESTIONS = [
     source: "The Nedelin catastrophe — on 24 October 1960 a prototype R-16 ICBM's engine ignited while still fuelled on the Baikonur pad, causing a fire and explosion; the Soviet state suppressed the disaster for decades.",
     link: "https://en.wikipedia.org/wiki/Nedelin_catastrophe",
     fakes: [
-      "Test range reports engine malfunction during pre-flight checks",
-      "Military denies rumors of accident at launch site",
-      "Officials announce new safety protocol after minor mishap",
+      "A test range reports an engine malfunction during pre-flight checks after a Soviet missile ignites on the",
+      "The launch site is evacuated within minutes, and the incident is classified for 60 years",
+      "The missile ignited during fueling and the explosion killed 500 people including the design bureau's chief",
     ],
   },
   {
@@ -4041,9 +4041,9 @@ const QUESTIONS = [
     source: "The Flixborough disaster — a June 1974 explosion at a cyclohexane plant in North Lincolnshire killed 28 of the 72 people on site, after a bypass had been installed in place of a broken pipeline section.",
     link: "https://en.wikipedia.org/wiki/Flixborough_disaster",
     fakes: [
-      "Plant reports minor leak during routine maintenance",
-      "Village holds emergency drill after nearby factory alarm",
-      "Company unveils upgraded safety systems at chemical works",
+      "The pipe's shortcut was installed during a 1973 maintenance window and never inspected again",
+      "The shortcut was a 1973 maintenance decision to skip a cooling loop — the bypass valve was welded shut",
+      "A company unveils upgraded safety systems at a chemical works after a shortcut on a pipe ends in one of",
     ],
   },
   {
@@ -4072,8 +4072,8 @@ const QUESTIONS = [
     link: "https://en.wikipedia.org/wiki/Gospel_of_Jesus%27_Wife",
     fakes: [
       "Scholars translate newly discovered Coptic text fragment",
-      "Museum announces rare early Christian manuscript",
-      "University professor dates papyrus to 4th century",
+      "A museum announces a rare early Christian manuscript acquisition",
+      "A university professor dates a papyrus to the 4th century AD",
     ],
   },
   {
@@ -4086,9 +4086,9 @@ const QUESTIONS = [
     source: "The Dighton Rock — a 40-ton sandstone boulder found in the Taunton River, Massachusetts, carved with petroglyphs some claim are a Norse voyage record; the debate runs from the 1600s to today.",
     link: "https://en.wikipedia.org/wiki/Dighton_Rock",
     fakes: [
-      "Surveyors find unusual markings on river boulder",
-      "Historical society debates origin of carved stone",
-      "State considers relocating historic rock to museum",
+      "The carvings include a spiral pattern and a figure that resembles no known regional deity",
+      "Three separate expeditions have photographed the stone, and none agree on the number of figures",
+      "A state park ranger reports the stone has been moved twice by vandals and returned by police both times",
     ],
   },
   {
@@ -4103,7 +4103,7 @@ const QUESTIONS = [
     fakes: [
       "Veterinarian marvels at vitality of elderly village dog",
       "Owner credits long walks and simple diet for dog's health",
-      "Kennel club records unusual lifespan for breed",
+      "The dog's age is verified by records from the breeder dating to the 1920s",
     ],
   },
   {
@@ -4116,7 +4116,7 @@ const QUESTIONS = [
     source: "Wikipedia",
     link: "https://en.wikipedia.org/wiki/Rottnest_Island",
     fakes: [
-      "In 1696 Dutch settlers in Australia discovered a species of giant rat that could mimic human speech — the colonists called them 'hopping rats' and taught them to fetch water from the river.",
+      "In 1696 Dutch settlers in Australia found giant rats that mimicked human speech and fetched water — colonists called them 'hopping rats' and the island was renamed for them",
       "A 1696 Dutch expedition found an Australian island populated entirely by quokkas that had learned to dig wells — the sailors named it 'Rat's Nest' because the quokkas' digging made the island look like a giant warren.",
       "In 1696 a Dutch navigator charted an Australian island he called 'Rat's Nest' after a legend of giant rats that guarded the island's freshwater springs — the rats were later confirmed to be a species of oversized quokka.",
     ],
@@ -4131,9 +4131,9 @@ const QUESTIONS = [
     source: "Wikipedia",
     link: "https://en.wikipedia.org/wiki/Dyatlov_pass_incident",
     fakes: [
-      "In 1959 nine hikers in the Ural Mountains vanished overnight; their camp was found intact with meals still warm, and they were never seen again — a mystery that remains unsolved to this day.",
-      "A 1959 expedition in the Urals encountered a Yeti, and all nine members died from exposure during the escape — the incident was classified by the Soviet government as a 'natural disaster.'",
-      "In 1959 nine Soviet hikers in the Urals were killed by an avalanche that buried their tent — but the avalanche left no debris, made no sound, and reportedly glowed blue in the dark.",
+      "In 1959 nine hikers in the Urals vanished overnight; their camp was intact with warm meals, tent slashed from inside, one missing an eye and tongue, traces of radiation — never explained",
+      "Nine experienced hikers died mysteriously in the Ural Mountains — tent slashed from inside, one missing an eye and tongue, all showing traces of radiation, and the case was closed as a 'compelling natural force'",
+      "Nine Soviet hikers were killed when an avalanche buried their tent — but the avalanche left no debris, made no sound, glowed blue in the dark, and the government classified the site for 60 years",
     ],
   },
   {
@@ -4146,9 +4146,9 @@ const QUESTIONS = [
     source: "Wikipedia",
     link: "https://en.wikipedia.org/wiki/Gravity_hill",
     fakes: [
-      "In 1907 a Canadian railway discovered a stretch of track where trains rolled uphill without engine power — the phenomenon was later explained by a rare underground magnetic anomaly.",
-      "A 1907 gravity anomaly near Lytton, Canada, caused objects to spontaneously roll uphill — the site became a tourist attraction until scientists proved it was a hoax involving hidden motors.",
-      "In 1907 Canadian scientists discovered a 'reverse gravity' zone where falling objects rose — the government classified the site and eventually fenced it off after accidents occurred.",
+      "In 1907 a Canadian railway worker claimed a heavy railcar 'rolled uphill' on a gradient with no engine power — the incident became a tourist site until scientists proved hidden motors",
+      "A 1907 gravity anomaly near Lytton, Canada caused objects to roll uphill — a tourist site until scientists proved the gradient was a trick of the eye and the 'uphill' was actually downhill",
+      "In 1907 Canadian scientists found a 'reverse gravity' zone where falling objects rose — the site was fenced after accidents and the railway worker who reported it was discredited",
     ],
   },
   {
@@ -4161,9 +4161,9 @@ const QUESTIONS = [
     source: "Wikipedia",
     link: "https://en.wikipedia.org/wiki/Theft_of_the_Mona_Lisa",
     fakes: [
-      "The Mona Lisa was stolen in 1911 by a rival art dealer who hid it in a crate of oranges — the painting was later found rotting in a warehouse in Florence.",
-      "In 1911 the Mona Lisa was stolen and replaced with a forgery so good that even experts couldn't tell — the forgery now hangs in a museum in Argentina.",
-      "A 1911 heist at the Louvre saw the Mona Lisa stolen along with three other paintings — the thief was never caught, but the paintings were recovered from his estate.",
+      "The Mona Lisa was stolen in 1911 by a rival dealer who hid it in a crate of oranges — the painting was later found rotting in a warehouse in Florence and returned to the Louvre",
+      "In 1911 the Mona Lisa was stolen and replaced with a forgery so good that even experts couldn't tell — the forgery now hangs in a museum in Argentina",
+      "The painting was recovered from a Florence inn two years later, but the thief's accomplice was never identified and the forgery remains in a Buenos Aires museum",
     ],
   },
   {
@@ -4176,9 +4176,9 @@ const QUESTIONS = [
     source: "Wikipedia",
     link: "https://en.wikipedia.org/wiki/Hachikō",
     fakes: [
-      "A dog in 1920s Japan waited at a train station for his missing owner — when the owner finally returned 10 years later, the dog had built a nest of newspapers in the waiting area.",
-      "In 1925 a Japanese dog followed his owner's funeral procession daily — he eventually adopted a family of stray dogs and led them as a pack through Tokyo.",
-      "A loyal dog in 1920s Japan swam across a bay every day to reach his owner's island workplace — the 3-mile swim became a local legend and inspired a festival.",
+      "A dog in 1920s Japan waited at a train station for his missing owner — when the owner finally returned 10 years later, the dog had built a nest of newspapers in the waiting area",
+      "In 1925 a Japanese dog followed his owner's funeral procession daily — he eventually adopted a family of stray dogs and led them as a pack through Tokyo",
+      "A loyal dog in 1920s Japan swam across a bay every day to reach his owner's island workplace — the 3-mile swim became a local legend and inspired a festival",
     ],
   },
   {
@@ -4191,9 +4191,9 @@ const QUESTIONS = [
     source: "Wikipedia",
     link: "https://en.wikipedia.org/wiki/Galilean_moons",
     fakes: [
-      "Galileo's 1609 telescope observations revealed that Jupiter had a city built on its surface — the lights were too regular to be natural, sparking a 300-year debate.",
-      "In 1609 Galileo discovered that Jupiter emitted radio signals — the discovery was suppressed by the Church because it contradicted biblical teachings about celestial music.",
-      "A 1609 telescope sighting revealed a ninth planet beyond Saturn — Galileo kept the discovery secret for 20 years because he feared the Inquisition would burn him as a heretic.",
+      "Galileo's 1609 telescope observations revealed that Jupiter had a city built on its surface — the lights were too regular to be natural, sparking a 300-year debate",
+      "In 1609 Galileo discovered that Jupiter emitted radio signals — the discovery was suppressed by the Church because it contradicted biblical teachings about celestial music",
+      "A 1609 telescope sighting revealed a ninth planet beyond Saturn — Galileo kept the discovery secret for 20 years because he feared the Inquisition would burn him as a heretic",
     ],
   },
   {
@@ -4206,9 +4206,9 @@ const QUESTIONS = [
     source: "Wikipedia",
     link: "https://en.wikipedia.org/wiki/Royal_touch",
     fakes: [
-      "French kings in the 1700s cured illness by touching a special oil stored in the Vatican — the oil was so potent that a single drop could heal any disease.",
-      "In the 1770s a French alchemist discovered that gold leaf applied to the skin could cure tuberculosis — the treatment was so effective that entire villages lined up for gold.",
-      "French royalty in the 1700s used a 'healing crystal' passed down from Charlemagne — when the crystal was lost during the Revolution, the royal family's health reportedly declined.",
+      "French kings in the 1700s cured illness by touching a special oil stored in the Vatican — the oil was so potent that a single drop could heal any disease",
+      "In the 1770s a French alchemist discovered that gold leaf applied to the skin could cure tuberculosis — the treatment was so effective that entire villages lined up for gold",
+      "French royalty in the 1700s used a 'healing crystal' passed down from Charlemagne — when the crystal was lost during the Revolution, the royal family's health reportedly declined",
     ],
   },
   {
@@ -4221,9 +4221,9 @@ const QUESTIONS = [
     source: "Wikipedia",
     link: "https://en.wikipedia.org/wiki/Dowsing",
     fakes: [
-      "A 19th-century Welsh miner claimed his mustache could detect underground water — the vibration was so strong that it lifted off his face, making him a national celebrity.",
-      "In the 1840s a British scientist discovered that certain trees pointed toward underground water — the 'water-finding oak' became a protected species after loggers nearly cut them all down.",
-      "A 19th-century English inventor built a machine that could hear water underground — the device used a system of mirrors and levers to amplify the 'sound' of flowing water.",
+      "A 19th-century Welsh miner claimed his mustache could detect underground water — the vibration was so strong that it lifted off his face, making him a national celebrity",
+      "In the 1840s a British scientist discovered that certain trees pointed toward underground water — the 'water-finding oak' became a protected species after loggers nearly cut them all down",
+      "A 19th-century English inventor built a machine that could hear water underground — the device used a system of mirrors and levers to amplify the 'sound' of flowing water",
     ],
   },
   {
@@ -4236,9 +4236,9 @@ const QUESTIONS = [
     source: "Wikipedia",
     link: "https://en.wikipedia.org/wiki/Home_Championship",
     fakes: [
-      "The first international football match in 1872 ended in a 23-0 blowout — the Scottish team scored so many goals that the English team refused to play in any future matches.",
-      "A 1872 football match between Scotland and England was stopped after 15 minutes when a pig ran onto the pitch — the animal was credited with an equalizer by some fans.",
-      "The first international football game in 1872 was played in fog so thick that players couldn't see the goal — the match was abandoned after both teams kicked the wrong nets.",
+      "The first international football match in 1872 ended in a 23-0 blowout — the Scottish team scored so many goals that the English team refused to play in any future matches",
+      "An 1872 football match between Scotland and England was stopped after 15 minutes when a pig ran onto the pitch — the animal was credited with an equalizer by some fans",
+      "The first international football game in 1872 was played in fog so thick that players couldn't see the goal — the match was abandoned after both teams kicked the wrong nets",
     ],
   },
   {
@@ -4251,9 +4251,444 @@ const QUESTIONS = [
     source: "Wikipedia",
     link: "https://en.wikipedia.org/wiki/The_day_the_music_died",
     fakes: [
-      "In 1959 a plane crash killed three rock stars — but all three were later found alive, having faked their deaths to escape the pressures of fame.",
-      "A 1959 plane crash killed Buddy Holly and the crew — the crash was caused by a voodoo curse placed on the plane by a heartbroken fan, according to an investigation by Rolling Stone.",
-      "In 1959 a rock star died in a plane crash and his guitar continued to play by itself — the instrument was auctioned for millions and still reportedly makes music when nobody is watching.",
+      "In 1959 a plane crash killed three rock stars — but all three were later found alive, having faked their deaths to escape the pressures of fame",
+      "A 1959 plane crash killed Buddy Holly and the crew — the crash was caused by a voodoo curse placed on the plane by a heartbroken fan, according to an investigation by Rolling Stone",
+      "In 1959 a rock star died in a plane crash and his guitar continued to play by itself — the instrument was auctioned for millions and still reportedly makes music when nobody is watching",
     ],
   },
+  {
+    segment: "Business",
+    region: "UK",
+    era: "1810s",
+    outlet: "Wikipedia",
+    date: "1814-01-01",
+    real: "Fake war rumors crash the London Stock Exchange for days",
+    source: "The Great Stock Exchange Fraud of 1814 — false information about the Napoleonic Wars caused a panic on the London Stock Exchange.",
+    link: "https://en.wikipedia.org/wiki/Great_Stock_Exchange_Fraud_of_1814",
+    fakes: [
+      "Broker fakes telegram about peace treaty to move markets",
+      "Exchange suspends trading after false invasion report spreads",
+      "Clerk invents dispatch about naval victory to trigger sell-off",
+    ],
+  },
+  {
+    segment: "History",
+    region: "USA",
+    era: "1760s",
+    outlet: "Wikipedia",
+    date: "1765-01-01",
+    real: "Forged colonial documents fool historians for decades before exposed",
+    source: "The Horn Papers — a genealogical hoax of forged historical records from 1765 to 1795, published by William F. Horn, which fooled researchers for years.",
+    link: "https://en.wikipedia.org/wiki/Horn_Papers",
+    fakes: [
+      "Family tree published with fake royal lineage gets challenged",
+      "Historian's sources debunked after rival finds original records",
+      "Museum withdraws artifacts after provenance revealed as fabricated",
+    ],
+  },
+  {
+    segment: "Weird",
+    region: "USA",
+    era: "1980s",
+    outlet: "Wikipedia",
+    date: "1982-11-16",
+    real: "Ad exec vanishes in Wyoming wilderness and is never found",
+    source: "Paul Donald Kemp Jr. disappeared under mysterious circumstances in a remote part of Wyoming in November 1982 and was never found.",
+    link: "https://en.wikipedia.org/wiki/Death_of_Don_Kemp",
+    fakes: [
+      "Hiker's backpack found empty with no trace of the owner",
+      "Search called off after two weeks with no sign of missing man",
+      "Rancher reports stranger seen near last known location then gone",
+    ],
+  },
+  {
+    segment: "Disasters",
+    region: "Italy",
+    era: "1980s",
+    outlet: "Wikipedia",
+    date: "1980-06-27",
+    real: "Passenger jet breaks apart midair — cause still disputed 40 years on",
+    source: "Itavia Flight 870 crashed into the Tyrrhenian Sea in 1980 killing 81; the cause remains controversial with theories of a missile.",
+    link: "https://en.wikipedia.org/wiki/Itavia_Flight_870",
+    fakes: [
+      "Airline grounded after two aircraft found with identical structural flaw",
+      "Investigators find unexplained damage on wreckage recovered from seabed",
+      "Family files lawsuit after airline refuses to disclose crash findings",
+    ],
+  },
+  {
+    segment: "Disasters",
+    region: "USSR",
+    era: "1970s",
+    outlet: "Wikipedia",
+    date: "1971-07-30",
+    real: "Deadly virus escapes from secret bioweapons lab island and infects staff",
+    source: "The 1971 Aral smallpox incident — an outbreak resulted from a field test at a Soviet biological weapons facility on an island in the Aral Sea, sickening ten people.",
+    link: "https://en.wikipedia.org/wiki/1971_Aral_smallpox_incident",
+    fakes: [
+      "Lab leak traced to staff member who tracked pathogen on clothing",
+      "Island facility sealed after worker shows symptoms of unknown illness",
+      "Health ministry denies outbreak despite hospital reports of strange fever",
+    ],
+  },
+  {
+    segment: "Disasters",
+    region: "India",
+    era: "1940s",
+    outlet: "Wikipedia",
+    date: "1944-04-14",
+    real: "Explosive-laden ship blows up in harbor — colonial India's worst",
+    source: "The 1944 Bombay explosion occurred when the British freighter SS Fort Stikine exploded in Victoria Dock, killing over 500 people.",
+    link: "https://en.wikipedia.org/wiki/1944_Bombay_explosion",
+    fakes: [
+      "Dock fire spreads to ammunition store causing chain detonations",
+      "Harbor evacuated after spark ignites fumes from cargo hold",
+      "City blocks damaged in blast whose origin officials cannot explain",
+    ],
+  },
+  {
+    segment: "Animals",
+    region: "USA",
+    era: "2000s",
+    outlet: "Wikipedia",
+    date: "2006-01-01",
+    real: "Bees vanish overnight from hives — queen, larvae and all food left behind",
+    source: "Colony collapse disorder (CCD) is when the majority of worker bees in a honey bee colony disappear, leaving behind a queen, plenty of food, and nurse bees.",
+    link: "https://en.wikipedia.org/wiki/Colony_collapse_disorder",
+    fakes: [
+      "Beekeeper finds hive empty with no dead bees anywhere inside",
+      "Apiary losses prompt federal inspection of pesticide exposure levels",
+      "Farmers report pollination failure after sudden colony die-offs",
+    ],
+  },
+  {
+    segment: "Weird",
+    region: "USSR",
+    era: "1960s",
+    outlet: "Wikipedia",
+    date: "1968-03-27",
+    real: "First human in space dies in routine training flight — not a mission",
+    source: "Yuri Gagarin, the first human to go into space, died together with Vladimir Seryogin during a routine training flight in 1968.",
+    link: "https://en.wikipedia.org/wiki/Death_of_Yuri_Gagarin",
+    fakes: [
+      "Cosmonaut's family denies official cause after crash site sealed",
+      "Space program cancels flight after pilot fails mandatory physical",
+      "Investigation reveals jet was flying too low during practice run",
+    ],
+  },
+  {
+    segment: "History",
+    region: "USA",
+    era: "1900s",
+    outlet: "Wikipedia",
+    date: "1908-04-21",
+    real: "Explorer claims he reached the North Pole first — but his records don't add up",
+    source: "Frederick Cook was most known for allegedly being the first to reach the North Pole in 1908; a competing claim by Robert Peary sparked decades of dispute.",
+    link: "https://en.wikipedia.org/wiki/Frederick_Cook",
+    fakes: [
+      "Navigation logs questioned after rival expedition produces different route",
+      "Explorer's diary published posthumously with entries that don't match",
+      "Geographic society strips honor after route analysis shows implausibility",
+    ],
+  },
+  {
+    segment: "Weird",
+    region: "USA",
+    era: "1890s",
+    outlet: "Wikipedia",
+    date: "1899-06-25",
+    real: "Reporters fake a story about companies bidding to demolish the Great Wall",
+    source: "The Great Wall of China hoax — a faked newspaper story concocted on June 25, 1899, by four reporters in Denver about bids by American businesses on a contract to demolish the Wall.",
+    link: "https://en.wikipedia.org/wiki/Great_Wall_of_China_hoax",
+    fakes: [
+      "Wire service retracts report after foreign ministry demands explanation",
+      "City council denies involvement in rumor about landmark demolition bid",
+      "Editor issues apology after prank story spreads to other newspapers",
+    ],
+  },
+  {
+    segment: "Weird",
+    region: "Europe",
+    era: "2000s",
+    outlet: "Wikipedia",
+    date: "2003-01-01",
+    real: "Study claiming blondes will go extinct in 200 years turns out to be a hoax",
+    source: "The 'disappearing blonde gene' refers to a hoax claiming a scientific study had estimated blonds would become extinct within two centuries.",
+    link: "https://en.wikipedia.org/wiki/Disappearing_blonde_gene",
+    fakes: [
+      "Geneticist debunks viral claim about hair color extinction timeline",
+      "University issues statement after study is cited without their knowledge",
+      "Media corrects story after original research found to be fabricated",
+    ],
+  },
+  {
+    segment: "SciTech",
+    region: "Global",
+    era: "1930s",
+    outlet: "Wikipedia",
+    date: "1930-01-01",
+    real: "Psychic experiments work great — then fail every time they're repeated",
+    source: "The decline effect — first described by parapsychologist Joseph Banks Rhine in the 1930s to describe the disappearance of extrasensory perception results over time.",
+    link: "https://en.wikipedia.org/wiki/Decline_effect",
+    fakes: [
+      "Lab finds earlier positive results cannot be replicated by new team",
+      "Researcher's published findings fail to hold up under blind testing",
+      "Meta-analysis shows effect size shrinking across successive studies",
+    ],
+  },
+  {
+    segment: "Weird",
+    region: "Russia",
+    era: "2010s",
+    outlet: "Wikipedia",
+    date: "2013-01-01",
+    real: "Online 'game' that teens are told to complete leads to real-world harm",
+    source: "The Blue Whale Challenge — a social network phenomenon first appeared in Russia in 2013, claimed to exist in several countries, involving a series of tasks.",
+    link: "https://en.wikipedia.org/wiki/Blue_Whale_Challenge",
+    fakes: [
+      "School notifies parents after students report completing online tasks",
+      "Platform removes group after moderator flagged for encouraging danger",
+      "Counselor identifies pattern linking online group to student incidents",
+    ],
+  },
+  {
+    segment: "Sports",
+    region: "USA",
+    era: "2000s",
+    outlet: "Wikipedia",
+    date: "2007-01-01",
+    real: "Referee admits using insider info from his own betting ring to fix games",
+    source: "The 2007 NBA betting scandal involved accusations that a referee used his knowledge of relationships between referees and players to influence games.",
+    link: "https://en.wikipedia.org/wiki/2007_NBA_betting_scandal",
+    fakes: [
+      "Commission investigates calls that consistently favored betting favorites",
+      "Official suspended after tipster network linked to officiating crew",
+      "Investigation reveals pattern of foul calls matching wagers placed",
+    ],
+  },
+  {
+    segment: "Sports",
+    region: "USA",
+    era: "1950s",
+    outlet: "Wikipedia",
+    date: "1951-01-01",
+    real: "College alters transcripts of star athletes to keep them eligible to play",
+    source: "The William & Mary scandal of 1951 was a transcript-altering scandal at the College of William & Mary involving football and basketball programs.",
+    link: "https://en.wikipedia.org/wiki/1951_William_&_Mary_scandal",
+    fakes: [
+      "University suspends programs after academic fraud is reported by staff",
+      "Athletic director resigns following discovery of altered academic records",
+      "Conference investigates eligibility of players with modified transcripts",
+    ],
+  },
+  {
+    segment: "Sports",
+    region: "USA",
+    era: "2000s",
+    outlet: "Wikipedia",
+    date: "2002-01-01",
+    real: "Olympic bid won through bribery — host city stripped of games after scandal",
+    source: "The 2002 Olympic Winter Games bid scandal involved allegations of bribery used to win the rights to host the games in Salt Lake City.",
+    link: "https://en.wikipedia.org/wiki/2002_Winter_Olympic_bid_scandal",
+    fakes: [
+      "Committee member's records seized in corruption probe before vote",
+      "Host city faces internal review after payment records go missing",
+      "Official inquiry launched following whistleblower allegations about votes",
+    ],
+  },
+  {
+    segment: "Disasters",
+    region: "Poland",
+    era: "1960s",
+    outlet: "Wikipedia",
+    date: "1962-10-09",
+    real: "Tank crushes bystanders during military parade — state hides the extent",
+    source: "The 1962 Szczecin military parade accident — a tank of the Polish People's Army crushed bystanders, killing seven children and injuring others.",
+    link: "https://en.wikipedia.org/wiki/1962_Szczecin_military_parade_accident",
+    fakes: [
+      "Crowd pressed against barrier as vehicle fails to stop at crossing",
+      "Official casualty figure contradicted by local hospital records",
+      "State denies responsibility after families demand answers about deaths",
+    ],
+  },
+  {
+    segment: "Animals",
+    region: "Argentina",
+    era: "2010s",
+    outlet: "Wikipedia",
+    date: "2016-01-01",
+    real: "Largest locust swarm in 60 years strips fields bare in days",
+    source: "In January 2016, Argentina faced the largest locust swarm for over 60 years; the agriculture agency's chief said it was impossible to contain.",
+    link: "https://en.wikipedia.org/wiki/January_2016_Argentine_locust_swarm",
+    fakes: [
+      "Farmer reports crops destroyed overnight by insect cloud from sky",
+      "Government declares agricultural emergency after swarm crosses border",
+      "Aerial spraying deployed as insects strip vegetation across region",
+    ],
+  },
+  {
+    segment: "Disasters",
+    region: "Bangladesh",
+    era: "2010s",
+    outlet: "Wikipedia",
+    date: "2012-11-24",
+    real: "Garment factory fire kills 117 — exits were locked and windows barred",
+    source: "The 2012 Dhaka garment factory fire broke out on 24 November 2012 in the Tazreen Fashion factory; at least 117 people died.",
+    link: "https://en.wikipedia.org/wiki/2012_Dhaka_garment_factory_fire",
+    fakes: [
+      "Workers trapped after fire escapes through blocked emergency stairway",
+      "Owner charged following discovery that safety exits had been welded shut",
+      "Survivors describe jumping from windows to escape spreading flames",
+    ],
+  },
+  {
+    segment: "Disasters",
+    region: "UK",
+    era: "2000s",
+    outlet: "Wikipedia",
+    date: "2005-12-11",
+    real: "Fuel tank overflows and ignites — Europe's biggest fire since WWII",
+    source: "The Buncefield fire was a major fire at an oil storage facility that started at 06:01 UTC on 11 December 2005 near the M25 motorway.",
+    link: "https://en.wikipedia.org/wiki/Buncefield_fire",
+    fakes: [
+      "Motorway closed for weeks after fuel vapor cloud ignites at depot",
+      "Investigation finds faulty sensor allowed tank to overflow undetected",
+      "Residents evacuated as fireball lights up sky across entire county",
+    ],
+  },
+  {
+    segment: "SciTech",
+    region: "Global",
+    era: "2000s",
+    outlet: "Wikipedia",
+    date: "2005-01-01",
+    real: "Astronomers fight over who gets to name the newest dwarf planet",
+    source: "The controversy over the discovery of Haumea involved competing claims and a naming dispute among astronomers.",
+    link: "https://en.wikipedia.org/wiki/Controversy_over_the_discovery_of_Haumea",
+    fakes: [
+      "Observatory announces find but rival team claims earlier detection",
+      "Naming committee delays announcement after two groups submit proposals",
+      "Paper retracted after priority dispute reveals simultaneous observations",
+    ],
+  },
+  {
+    segment: "Sports",
+    region: "Ireland",
+    era: "2010s",
+    outlet: "Wikipedia",
+    date: "2016-01-01",
+    real: "Olympic tickets resold at huge markups — organizers launch inquiry",
+    source: "The 2016 Olympic Council of Ireland ticketing scandal involved the illegal resale and price-gouging of corporate hospitality tickets.",
+    link: "https://en.wikipedia.org/wiki/2016_Summer_Olympics_ticket_scandal",
+    fakes: [
+      "Organizers cancel bookings after resale prices violate ticket terms",
+      "Sponsor complains of marked-up seats appearing on secondary market",
+      "Committee reviews security after unauthorized resale links found",
+    ],
+  },
+  {
+    segment: "Sports",
+    region: "USA",
+    era: "1990s",
+    outlet: "Wikipedia",
+    date: "1995-01-01",
+    real: "Bull-riding tour launches as the only PBR circuit, then gets absorbed",
+    source: "The Bud Light Cup Series was the first tour and in its first year was the only tour of the Professional Bull Riders (PBR).",
+    link: "https://en.wikipedia.org/wiki/Bud_Light_Cup_Series",
+    fakes: [
+      "Sponsor pulls funding after circuit merges with competing organization",
+      "Riders strike over contract terms in newly formed touring series",
+      "League expands after second circuit forms to challenge dominant tour",
+    ],
+  },
+  {
+    segment: "Disasters",
+    region: "UK",
+    era: "1980s",
+    outlet: "Wikipedia",
+    date: "1981-01-01",
+    real: "Largest tornado outbreak in European history hits the UK",
+    source: "The 1981 United Kingdom tornado outbreak is regarded as the largest recorded tornado outbreak in European history.",
+    link: "https://en.wikipedia.org/wiki/1981_United_Kingdom_tornado_outbreak",
+    fakes: [
+      "Weather service records dozens of funnel clouds in single afternoon",
+      "Insurance pays record claims after storm system crosses entire country",
+      "Meteorologists baffled by scale of outbreak for a region not known for them",
+    ],
+  },
+  {
+    segment: "SciTech",
+    region: "Ecuador",
+    era: "2000s",
+    outlet: "Wikipedia",
+    date: "2000-01-01",
+    real: "First industrial copper mine in the Amazon sparks a legal fight",
+    source: "The Mirador mine is one of the largest copper reserves in Ecuador and the first industrial-scale copper project to be developed in the Amazon.",
+    link: "https://en.wikipedia.org/wiki/Mirador_mine",
+    fakes: [
+      "Indigenous groups block access road after mining permits are granted",
+      "River contamination reported downstream of newly opened extraction site",
+      "Court halts operations after compliance reviews find permit violations",
+    ],
+  },
+  {
+    segment: "Sports",
+    region: "South Africa",
+    era: "2010s",
+    outlet: "Wikipedia",
+    date: "2010-01-01",
+    real: "Athlete's hormone levels spark a global fight over who may compete",
+    source: "Caster Semenya's eligibility has been the subject of international controversy and regulatory rulings about testosterone levels in female athletics.",
+    link: "https://en.wikipedia.org/wiki/Caster_Semenya",
+    fakes: [
+      "Governing body issues new rule after appeals over natural hormone levels",
+      "Rival athletes petition for review of classification decision timeline",
+      "Federal court hears challenge to regulation on natural athletic advantage",
+    ],
+  },
+  {
+    segment: "Sports",
+    region: "Kenya",
+    era: "2020s",
+    outlet: "Wikipedia",
+    date: "2023-01-01",
+    real: "Marathon world record holder dies at 24 — the record still stands",
+    source: "Kelvin Kiptum held the marathon world record between 2023 and 2026; as of 2026 he still held the record after his death.",
+    link: "https://en.wikipedia.org/wiki/Kelvin_Kiptum",
+    fakes: [
+      "Federation proposes rule change after record stands unchallenged for years",
+      "Fans campaign for record to be broken in tribute to late champion",
+      "Coach reveals training methods that many believe made the record possible",
+    ],
+  },
+  {
+    segment: "History",
+    region: "India",
+    era: "1940s",
+    outlet: "Wikipedia",
+    date: "1945-08-18",
+    real: "Famous leader's death is never confirmed — his body was never identified",
+    source: "Subhas Chandra Bose died in a plane crash in 1945; the circumstances and whether he actually died remain disputed in India.",
+    link: "https://en.wikipedia.org/wiki/Death_of_Subhas_Chandra_Bose",
+    fakes: [
+      "Government forms secret committee after remains cannot be identified",
+      "Family rejects official narrative citing inconsistencies in crash report",
+      "Archives stay sealed for decades despite repeated public disclosure requests",
+    ],
+  },
+  {
+    segment: "Disasters",
+    region: "Zambia",
+    era: "1960s",
+    outlet: "Wikipedia",
+    date: "1961-09-18",
+    real: "UN aircraft carrying diplomats crashes — investigation points to sabotage",
+    source: "On 18 September 1961, a DC-6 of Transair Sweden operating for the United Nations crashed near Ndola, Northern Rhodesia (now Zambia). The crash resulted in the deaths of UN Secretary-General Dag Hammarskjold's party.",
+    link: "https://en.wikipedia.org/wiki/1961_Ndola_Transair_Sweden_Douglas_DC-6_crash",
+    fakes: [
+      "Wreckage examination reveals damage inconsistent with mechanical failure",
+      "Family disputes government's explanation of circumstances around crash",
+      "Investigator's findings classified after conflicting witness statements",
+    ],
+  }
 ];
